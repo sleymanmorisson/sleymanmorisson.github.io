@@ -106,37 +106,17 @@
 @media(max-width:900px){.image-frame.hero-portrait img{height:480px}}
 @media(max-width:600px){.hero-image{width:100%;max-width:380px;margin:0 auto}.image-frame.hero-portrait img{height:380px}.hero-image:after{background:radial-gradient(ellipse 80% 84% at 50% 45%,transparent 50%,rgba(5,18,29,.25) 78%,rgba(5,18,29,.65) 100%),linear-gradient(0deg,rgba(5,18,29,.55),transparent 25%)}.collaboration-photos{grid-template-columns:1fr}.collaboration-photos img{height:260px}.engagement-concept{max-height:240px}}
 
+/* Portfolio refinement: research themes, portrait integration and contact details */
+.research-theme-intro{max-width:760px;color:#68747a;font-size:13px;margin:0 0 22px}.research-theme-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px!important}.research-theme-grid article{background:#fffdf8;border:1px solid #ded8cc;padding:22px;min-height:170px}.research-theme-grid article>span{font:700 10px Manrope;color:#a98c5c;letter-spacing:.15em}.research-theme-grid h4{font:600 16px/1.4 Manrope;margin:10px 0}.research-theme-grid p{font-size:12px;line-height:1.7;color:#68747a;margin:0}.research-theme-close,.network-close{font:italic 17px/1.6 Georgia,serif;color:#8b7048;margin:24px 0 0}.networks>p:first-of-type{max-width:900px;line-height:1.85}.networks .network-close{font-size:16px}.email-link span,.phone-link span{display:inline-block;color:var(--gold);font-size:18px;margin-right:9px;vertical-align:-1px}.hero-image:after{pointer-events:none}.image-frame.hero-portrait img{border:0!important;outline:0!important;box-shadow:none!important;filter:none!important}@media(max-width:700px){.research-theme-grid{grid-template-columns:1fr!important}.research-theme-grid article{min-height:0}}
 
-/* Portfolio refinement: portrait integration, research themes and complete imagery */
-.hero-image{isolation:isolate}
-.image-frame.hero-portrait{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;overflow:visible;mask-image:radial-gradient(ellipse 76% 76% at 52% 45%,#000 55%,rgba(0,0,0,.92) 72%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 76% 76% at 52% 45%,#000 55%,rgba(0,0,0,.92) 72%,transparent 100%)}
-.image-frame.hero-portrait:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 42%,rgba(4,16,28,.10) 68%,rgba(4,16,28,.55) 100%);pointer-events:none}
-.image-frame.hero-portrait img{display:block;width:100%;height:540px;object-fit:contain;object-position:center bottom;mix-blend-mode:screen;filter:none;opacity:.98;border:0!important;box-shadow:none!important;background:transparent}
-.hero-image:after{content:"";position:absolute;z-index:-1;inset:8% 2% 12% 0;background:radial-gradient(ellipse at center,rgba(34,111,158,.2),rgba(9,27,43,.05) 48%,transparent 72%);pointer-events:none}
-.hero-image .image-note{border:0;box-shadow:0 8px 28px rgba(0,0,0,.22)}
-.research-theme-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px!important;margin-top:40px}
-.research-theme-intro,.research-theme,.research-theme-closing{min-width:0;padding:24px;background:#f4f1eb;border:1px solid #e4ded2}
-.research-theme-intro{grid-column:1/-1;background:#172832;color:#fff;padding:28px 32px}
-.research-theme-intro .mini-label{color:#d6ad6b}
-.research-theme-intro h3{font:500 clamp(20px,2.5vw,29px)/1.35 Manrope, sans-serif;color:#fff;max-width:850px;margin:12px 0 0}
-.research-theme>span{font:700 11px Manrope;letter-spacing:.16em;color:#a98c5c}
-.research-theme h4{font:600 17px/1.35 Manrope;color:#182832;margin:12px 0 8px}
-.research-theme p{font-size:12px;line-height:1.8;color:#5b6870;margin:0}
-.research-theme-closing{grid-column:1/-1;margin:0;background:#ebe6dc;color:#39474e;font:italic 15px/1.8 Georgia,serif}
-.engagement-concept{display:block;width:100%;height:auto;max-height:330px;object-fit:contain;object-position:center;margin:16px 0 8px;background:#17242d;border:0!important}
-.farmer-engagement-photo{max-height:none;height:240px;object-fit:cover;object-position:center 35%;background:transparent}
-.engagement-list article{min-width:0}
-.contact-method{display:flex!important;align-items:center;gap:12px}
-.contact-method span{display:inline-grid;place-items:center;width:30px;height:30px;flex:0 0 30px;border:1px solid rgba(169,140,92,.45);border-radius:50%;font-size:16px;color:#a98c5c}
-.portfolio-photo-pair img{object-fit:cover}
-@media(max-width:700px){
- .image-frame.hero-portrait img{height:390px}
- .research-theme-grid{grid-template-columns:1fr}
- .research-theme-intro,.research-theme-closing{grid-column:auto}
- .research-theme-intro{padding:23px}
- .engagement-concept{max-height:300px}
-}
+/* Final refinement: preserve the approved hero background and blend the original portrait into it. */
+.hero-inner{grid-template-columns:minmax(0,1.02fr) minmax(390px,.98fr);gap:34px;align-items:center}
+.hero-copy{max-width:650px}.hero-name{font-size:clamp(38px,4.2vw,60px);letter-spacing:-.055em;line-height:1.02;max-width:680px}.hero-statement{max-width:650px}.hero-image{max-width:none;width:100%;min-height:590px;align-items:flex-end;justify-content:center;margin-right:-12px}.image-frame.hero-portrait{max-width:100%;display:flex;align-items:flex-end;justify-content:center}.image-frame.hero-portrait img{height:650px;max-width:100%;object-fit:contain;object-position:center bottom;mix-blend-mode:lighten;mask-image:radial-gradient(ellipse 82% 88% at 50% 46%,#000 59%,rgba(0,0,0,.88) 72%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 82% 88% at 50% 46%,#000 59%,rgba(0,0,0,.88) 72%,transparent 100%)}
+.hero-image:before{background:radial-gradient(ellipse at 52% 48%,rgba(91,163,194,.27),rgba(12,34,49,.10) 58%,transparent 78%)}
+.hero-image:after{background:radial-gradient(ellipse 82% 88% at 50% 45%,transparent 57%,rgba(5,18,29,.12) 75%,rgba(5,18,29,.55) 100%),linear-gradient(90deg,rgba(5,18,29,.32),transparent 20%,transparent 80%,rgba(5,18,29,.28)),linear-gradient(0deg,rgba(5,18,29,.52),transparent 24%)}
+.venture-photo-branded{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:14px;align-items:center;position:relative}.venture-photo-branded>img{height:430px;width:100%;object-fit:cover}.venture-photo-branded .company-logo-panel{position:relative;align-self:center;background:#f8f7f1;border:1px solid rgba(197,164,109,.55);padding:12px 9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:128px;box-shadow:0 10px 28px rgba(0,0,0,.16)}.company-logo-panel img{width:100%;height:86px;object-fit:contain}.company-logo-panel span{font-size:7px;letter-spacing:.12em;color:#6f7778;text-align:center}.venture-photo-branded>span{grid-column:1/-1;position:static;display:block;background:transparent;color:var(--gold);padding:0;font-size:9px;letter-spacing:.14em}.central-oil-photo.venture-photo-branded{grid-template-columns:minmax(0,1fr) 112px}.central-oil-photo.venture-photo-branded>img{height:320px;width:100%;object-fit:cover}.central-oil-photo.venture-photo-branded .company-logo-panel{background:#fff;min-height:128px}.logo-source-note{font-size:10px!important;color:#aeb8bd!important;line-height:1.5!important;margin-top:12px}.institution-line{display:flex;align-items:center;gap:13px;margin:4px 0 12px}.institution-line h4{margin:0!important}.institution-logo{width:54px;height:54px;object-fit:contain;background:#fff;border-radius:4px;padding:3px}.kuhis-logo{width:58px;height:58px}
+@media(max-width:1100px){.hero-inner{grid-template-columns:minmax(0,1fr) minmax(330px,.85fr);gap:18px}.image-frame.hero-portrait img{height:570px}.hero-image{min-height:540px}}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr .82fr}.image-frame.hero-portrait img{height:500px}.hero-image{min-height:490px}.venture-photo-branded{grid-template-columns:minmax(0,1fr) 92px;gap:10px}.company-logo-panel img{height:70px}.central-oil-photo.venture-photo-branded>img{height:280px}}
+@media(max-width:600px){.hero-inner{display:flex;flex-direction:column;align-items:stretch}.hero-copy{order:1}.hero-image{order:2;width:100%;max-width:420px;min-height:0;margin:0 auto}.image-frame.hero-portrait img{height:420px}.hero-image:after{background:radial-gradient(ellipse 84% 88% at 50% 45%,transparent 55%,rgba(5,18,29,.2) 78%,rgba(5,18,29,.6) 100%),linear-gradient(0deg,rgba(5,18,29,.52),transparent 25%)}.venture-photo-branded{grid-template-columns:minmax(0,1fr) 86px;gap:9px}.venture-photo-branded>img{height:300px}.central-oil-photo.venture-photo-branded>img{height:240px}.company-logo-panel{padding:8px 6px!important}.company-logo-panel img{height:62px}.company-logo-panel span{font-size:6px}.institution-logo{width:46px;height:46px}.kuhis-logo{width:50px;height:50px}}
 
-.research-theme-intro{display:block!important}
-.research-theme-intro .mini-label{display:inline-block;background:transparent!important;padding:0!important}
-.network-closing{font:700 11px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9a7d4e;margin-top:18px}
+.tedx-video{margin-top:18px;position:relative;aspect-ratio:16/9;max-width:560px;background:#071725}.tedx-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.central-logo-panel{text-decoration:none;cursor:pointer}.central-logo-panel:hover{outline:2px solid var(--gold);outline-offset:2px}.institution-line{max-width:100%}.institution-line h4{line-height:1.5}
