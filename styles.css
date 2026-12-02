@@ -105,3 +105,38 @@
 .collaboration-photos figcaption{padding:13px 15px;font-size:11px;color:#48565e}
 @media(max-width:900px){.image-frame.hero-portrait img{height:480px}}
 @media(max-width:600px){.hero-image{width:100%;max-width:380px;margin:0 auto}.image-frame.hero-portrait img{height:380px}.hero-image:after{background:radial-gradient(ellipse 80% 84% at 50% 45%,transparent 50%,rgba(5,18,29,.25) 78%,rgba(5,18,29,.65) 100%),linear-gradient(0deg,rgba(5,18,29,.55),transparent 25%)}.collaboration-photos{grid-template-columns:1fr}.collaboration-photos img{height:260px}.engagement-concept{max-height:240px}}
+
+
+/* Portfolio refinement: portrait integration, research themes and complete imagery */
+.hero-image{isolation:isolate}
+.image-frame.hero-portrait{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;overflow:visible;mask-image:radial-gradient(ellipse 76% 76% at 52% 45%,#000 55%,rgba(0,0,0,.92) 72%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 76% 76% at 52% 45%,#000 55%,rgba(0,0,0,.92) 72%,transparent 100%)}
+.image-frame.hero-portrait:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,transparent 42%,rgba(4,16,28,.10) 68%,rgba(4,16,28,.55) 100%);pointer-events:none}
+.image-frame.hero-portrait img{display:block;width:100%;height:540px;object-fit:contain;object-position:center bottom;mix-blend-mode:screen;filter:none;opacity:.98;border:0!important;box-shadow:none!important;background:transparent}
+.hero-image:after{content:"";position:absolute;z-index:-1;inset:8% 2% 12% 0;background:radial-gradient(ellipse at center,rgba(34,111,158,.2),rgba(9,27,43,.05) 48%,transparent 72%);pointer-events:none}
+.hero-image .image-note{border:0;box-shadow:0 8px 28px rgba(0,0,0,.22)}
+.research-theme-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px!important;margin-top:40px}
+.research-theme-intro,.research-theme,.research-theme-closing{min-width:0;padding:24px;background:#f4f1eb;border:1px solid #e4ded2}
+.research-theme-intro{grid-column:1/-1;background:#172832;color:#fff;padding:28px 32px}
+.research-theme-intro .mini-label{color:#d6ad6b}
+.research-theme-intro h3{font:500 clamp(20px,2.5vw,29px)/1.35 Manrope, sans-serif;color:#fff;max-width:850px;margin:12px 0 0}
+.research-theme>span{font:700 11px Manrope;letter-spacing:.16em;color:#a98c5c}
+.research-theme h4{font:600 17px/1.35 Manrope;color:#182832;margin:12px 0 8px}
+.research-theme p{font-size:12px;line-height:1.8;color:#5b6870;margin:0}
+.research-theme-closing{grid-column:1/-1;margin:0;background:#ebe6dc;color:#39474e;font:italic 15px/1.8 Georgia,serif}
+.engagement-concept{display:block;width:100%;height:auto;max-height:330px;object-fit:contain;object-position:center;margin:16px 0 8px;background:#17242d;border:0!important}
+.farmer-engagement-photo{max-height:none;height:240px;object-fit:cover;object-position:center 35%;background:transparent}
+.engagement-list article{min-width:0}
+.contact-method{display:flex!important;align-items:center;gap:12px}
+.contact-method span{display:inline-grid;place-items:center;width:30px;height:30px;flex:0 0 30px;border:1px solid rgba(169,140,92,.45);border-radius:50%;font-size:16px;color:#a98c5c}
+.portfolio-photo-pair img{object-fit:cover}
+@media(max-width:700px){
+ .image-frame.hero-portrait img{height:390px}
+ .research-theme-grid{grid-template-columns:1fr}
+ .research-theme-intro,.research-theme-closing{grid-column:auto}
+ .research-theme-intro{padding:23px}
+ .engagement-concept{max-height:300px}
+}
+
+.research-theme-intro{display:block!important}
+.research-theme-intro .mini-label{display:inline-block;background:transparent!important;padding:0!important}
+.network-closing{font:700 11px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9a7d4e;margin-top:18px}
