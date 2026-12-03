@@ -204,3 +204,13 @@
 .activity-detail p b{color:#293940}
 @media(max-width:900px){.network-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.farmer-feature{grid-template-columns:1fr 1fr}.farmer-feature figure img{height:320px}}
 @media(max-width:650px){.engagement-list{grid-template-columns:1fr}.farmer-feature{grid-column:auto;grid-template-columns:1fr}.farmer-feature figure img{height:auto;max-height:430px}.networks{padding:26px 20px}.network-grid{grid-template-columns:1fr}.network-grid article{min-height:0}.research-activity-list{grid-template-columns:1fr}.research-activity[open]{grid-column:auto}.research-activity summary{grid-template-columns:25px 1fr;gap:8px}.research-activity summary>i{grid-column:2}.concept-card .engagement-concept{max-height:620px;aspect-ratio:4/5}}
+
+
+/* Safe image corrections: preserve logo proportions and prevent portrait/photo distortion. */
+.institution-line { display:flex; align-items:center; gap:13px; min-width:0; }
+.institution-logo { display:block; flex:0 0 54px; width:54px; height:54px; max-width:54px; object-fit:contain; object-position:center; background:#fff; padding:3px; border-radius:4px; }
+.institution-logo.kuhis-logo, .kuhis-logo { flex-basis:58px; width:58px; height:58px; max-width:58px; object-fit:contain; }
+.institution-line h4 { min-width:0; }
+.central-oil-photo > img { display:block; width:100%; height:330px; object-fit:cover; object-position:center 35%; }
+.central-oil-photo .company-logo-panel img { width:100%; height:86px; object-fit:contain; object-position:center; }
+@media (max-width:600px) { .institution-logo { flex-basis:46px; width:46px; height:46px; max-width:46px; } .kuhis-logo { flex-basis:50px; width:50px; height:50px; max-width:50px; } .central-oil-photo > img { height:240px; } }
