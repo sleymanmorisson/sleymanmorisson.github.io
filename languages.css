@@ -1,0 +1,91 @@
+/* Languages section — designed to match the portfolio's existing navy/gold/cream theme. */
+.languages-section {
+  position: relative;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.language-card {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 17px;
+  min-width: 0;
+  padding: 23px 22px;
+  background: #fffdf8;
+  border: 1px solid rgba(16, 24, 32, .12);
+  box-shadow: 0 10px 28px rgba(16, 24, 32, .035);
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.language-card:hover {
+  transform: translateY(-3px);
+  border-color: #b99b69;
+  box-shadow: 0 15px 32px rgba(16, 24, 32, .075);
+}
+
+.language-code {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  background: #14232d;
+  color: #d0b27d;
+  font: 700 13px/1 Manrope, sans-serif;
+  letter-spacing: .08em;
+}
+
+.language-details h3 {
+  margin: 0 0 5px;
+  color: #172630;
+  font: 600 17px/1.35 Manrope, sans-serif;
+}
+
+.language-level,
+.language-note {
+  margin: 0;
+  color: #59656b;
+  font: 400 11px/1.7 "DM Sans", sans-serif;
+}
+
+.language-note {
+  color: #8b7048;
+}
+
+.language-mark {
+  justify-self: end;
+  padding: 7px 9px;
+  border: 1px solid rgba(169, 140, 92, .45);
+  color: #8b7048;
+  font: 700 8px/1.2 "DM Sans", sans-serif;
+  letter-spacing: .11em;
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .language-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 430px) {
+  .language-card {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 13px;
+    padding: 18px 15px;
+  }
+  .language-code {
+    width: 46px;
+    height: 46px;
+  }
+  .language-mark {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: -4px;
+  }
+}
