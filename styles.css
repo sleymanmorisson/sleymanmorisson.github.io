@@ -94,3 +94,123 @@
 .hero-image:before{inset:0;background:radial-gradient(ellipse at 52% 42%,rgba(91,163,194,.22),rgba(12,34,49,.08) 55%,transparent 76%);filter:blur(16px);z-index:-1}
 .hero-image:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 76% 82% at 52% 43%,transparent 52%,rgba(5,18,29,.18) 75%,rgba(5,18,29,.65) 100%),linear-gradient(90deg,rgba(5,18,29,.42),transparent 23%,transparent 78%,rgba(5,18,29,.34)),linear-gradient(0deg,rgba(5,18,29,.62),transparent 27%);z-index:1}
 .image-frame.hero-portrait{width:100%;height:100%;padding:0!important;margin:0;background:transparent!important;border:0!important;box-shadow:none!important;overflow:visible;mask-image:none;-webkit-mask-image:none}
+
+/* FINAL CORRECTION — compact focus strip; prevent overlap with hero text */
+
+.hero {
+  min-height: 0 !important;
+  height: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden;
+}
+
+.hero > .hero-inner {
+  width: min(1160px, calc(100% - 64px));
+  min-height: 0 !important;
+  flex: 1 0 auto;
+  padding-top: 55px !important;
+  padding-bottom: 45px !important;
+  display: grid !important;
+  grid-template-columns: 1.08fr 0.92fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero > .hero-disciplines {
+  position: relative !important;
+  inset: auto !important;
+  width: 100%;
+  flex: 0 0 auto;
+  margin-top: 0 !important;
+  z-index: 4;
+  background: rgba(2, 14, 26, 0.9);
+}
+
+.hero .hero-disciplines .wrap {
+  width: min(1160px, calc(100% - 64px));
+  margin: 0 auto;
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  padding: 12px 0 !important;
+}
+
+.hero .hero-disciplines .wrap > div {
+  min-width: 0;
+  min-height: 52px !important;
+  display: flex;
+  align-items: center;
+  gap: 8px !important;
+  padding: 6px 10px !important;
+  border-right: 1px solid rgba(220, 168, 78, 0.4);
+  font-size: 10px !important;
+  line-height: 1.35 !important;
+}
+
+.hero .hero-disciplines .discipline-icon {
+  flex: 0 0 24px;
+  min-width: 24px !important;
+  font-size: 20px !important;
+  line-height: 1 !important;
+}
+
+.hero .hero-disciplines span {
+  font-size: 10px !important;
+  line-height: 1.35 !important;
+  overflow-wrap: normal;
+}
+
+@media (max-width: 900px) {
+  .hero > .hero-inner {
+    width: calc(100% - 44px);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+    gap: 22px;
+  }
+
+  .hero .hero-disciplines .wrap {
+    width: calc(100% - 44px);
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero > .hero-inner {
+    width: calc(100% - 34px);
+    display: flex !important;
+    flex-direction: column;
+    padding: 38px 0 28px !important;
+    gap: 18px;
+  }
+
+  .hero > .hero-disciplines .wrap {
+    width: calc(100% - 28px);
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    padding: 10px 0 !important;
+  }
+
+  .hero .hero-disciplines .wrap > div {
+    min-height: 48px !important;
+    padding: 6px !important;
+    border-bottom: 1px solid rgba(220, 168, 78, 0.25);
+  }
+
+  .hero .hero-disciplines .wrap > div:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .hero .hero-disciplines .wrap > div:last-child {
+    grid-column: 1 / -1;
+    border-right: 0;
+    border-bottom: 0;
+  }
+
+  .hero .hero-disciplines span {
+    font-size: 9px !important;
+  }
+
+  .hero .hero-disciplines .discipline-icon {
+    font-size: 19px !important;
+  }
+}
