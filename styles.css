@@ -2464,3 +2464,41 @@ transform-origin: center bottom !important;
 }
 
 
+
+/* HOMEPAGE — STRONGER VERTICAL POSITIONING FIX */
+
+.hero {
+  padding-top: 0 !important;
+  align-items: start !important;
+}
+
+.hero-inner {
+  position: relative;
+  margin-top: -35px !important;
+}
+
+.hero-topline {
+  margin-top: 0 !important;
+  margin-bottom: 8px !important;
+}
+
+.hero h1 {
+  margin-top: 8px !important;
+  margin-bottom: 12px !important;
+}
+
+.hero-text {
+  margin-top: 8px !important;
+}
+
+.hero-text.secondary {
+  margin-top: 0 !important;
+}
+
+@media (max-width: 700px) {
+  .hero-inner {
+    margin-top: -15px !important;
+  }
+}
+
+
