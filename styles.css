@@ -1873,3 +1873,44 @@
 .hero .hero-topline-left {
   display: none !important;
 }
+
+
+/* ALIGN TOP SLOGAN WITH PORTRAIT CAPTION */
+.hero .hero-topline {
+  position: absolute !important;
+  top: 30px !important;
+  left: auto !important;
+  right: 0 !important;
+  width: 62% !important;
+  margin: 0 0 0 auto !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  text-align: right !important;
+}
+
+.hero .hero-topline-left {
+  display: none !important;
+}
+
+.hero .hero-topline-right {
+  margin-left: auto !important;
+  text-align: right !important;
+  color: #e8c98f !important;
+  opacity: 1 !important;
+  font-weight: 700 !important;
+}
+
+/* Keep the right edges aligned on tablets and phones */
+@media (max-width: 1000px) {
+  .hero .hero-topline {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    width: min(100%, 760px) !important;
+    margin: 0 auto !important;
+    justify-content: flex-end !important;
+    align-items: flex-end !important;
+    flex-direction: row !important;
+  }
+}
