@@ -1785,13 +1785,60 @@
 .hero .hero-portrait img {
   object-fit: contain !important;
   object-position: center top !important;
-  transform: none !important;
+ transform: scale(1.12) !important;
+transform-origin: center bottom !important;
   filter: none !important;
   opacity: 1 !important;
   max-height: none !important;
   height: auto !important;
   -webkit-mask-image: none !important;
   mask-image: none !important;
+}
+
+/* HOMEPAGE PORTRAIT — RESPONSIVE POSITIONING */
+
+.hero .hero-image {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-end !important;
+  overflow: visible !important;
+}
+
+.hero .image-frame.hero-portrait {
+  width: 100% !important;
+  max-width: 560px !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+@media (max-width: 900px) {
+  .hero .image-frame.hero-portrait {
+    max-width: 500px !important;
+  }
+
+  .hero .image-frame.hero-portrait img,
+  .hero .hero-portrait img {
+    width: 110% !important;
+    margin-left: -5% !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero .hero-image {
+    width: 100% !important;
+    max-width: 420px !important;
+    margin: 0 auto !important;
+  }
+
+  .hero .image-frame.hero-portrait {
+    max-width: 100% !important;
+  }
+
+  .hero .image-frame.hero-portrait img,
+  .hero .hero-portrait img {
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
 }
 
 /* Correct portrait caption positioning */
