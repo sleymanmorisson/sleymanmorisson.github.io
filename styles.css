@@ -2008,3 +2008,125 @@ transform-origin: center bottom !important;
   object-position: center !important;
   transform: none !important;
 }
+
+
+
+
+/* LANGUAGE SECTION — CARD DESIGN */
+
+.language-section {
+  margin-top: 55px;
+  padding-top: 35px;
+  border-top: 1px solid var(--line);
+}
+
+.language-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.language-heading h3 {
+  font: 500 clamp(26px, 3vw, 36px)/1.2 Manrope, sans-serif;
+  margin: 12px 0 0;
+}
+
+.language-heading h3 em {
+  color: #a98c5c;
+  font-family: Georgia, serif;
+}
+
+.language-heading > p {
+  max-width: 330px;
+  color: #7a858b;
+  font-size: 12px;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.language-card {
+  position: relative;
+  min-width: 0;
+  padding: 25px 20px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.language-index {
+  color: #a98c5c;
+  font-size: 10px;
+  letter-spacing: .15em;
+}
+
+.language-symbol {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 22px 0 18px;
+  background: var(--ink);
+  color: var(--gold);
+  font: 600 18px Georgia, serif;
+}
+
+.language-card h4 {
+  font: 600 19px Manrope, sans-serif;
+  margin: 0 0 8px;
+}
+
+.language-card > p {
+  min-height: 42px;
+  color: #68747a;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.language-level {
+  display: block;
+  height: 3px;
+  margin: 20px 0 12px;
+  background: #ddd7cb;
+}
+
+.language-level i {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+}
+
+.language-card small {
+  color: #8b7757;
+  font-size: 8px;
+  letter-spacing: .09em;
+}
+
+@media (max-width: 900px) {
+  .language-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .language-heading {
+    display: block;
+  }
+
+  .language-heading > p {
+    margin-top: 12px;
+  }
+
+  .language-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .language-card {
+    padding: 22px;
+  }
+}
+
