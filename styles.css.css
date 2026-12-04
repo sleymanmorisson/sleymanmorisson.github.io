@@ -209,7 +209,7 @@
    Keeps the original portrait file and all non-homepage sections unchanged. */
 @media (min-width: 901px) {
   .hero {
-    min-height: 660px;
+    min-height: 760px;
     height: min(760px, calc(100svh - 82px));
     display: flex;
     flex-direction: column;
