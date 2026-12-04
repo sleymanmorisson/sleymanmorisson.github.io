@@ -101,7 +101,6 @@
 .hero-image{max-width:560px;padding:0;margin:0;align-self:stretch;display:flex;align-items:flex-end;position:relative;isolation:isolate}
 .hero-image:before{inset:0;background:radial-gradient(ellipse at 52% 42%,rgba(91,163,194,.22),rgba(12,34,49,.08) 55%,transparent 76%);filter:blur(16px);z-index:-1}
 .hero-image:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 76% 82% at 52% 43%,transparent 52%,rgba(5,18,29,.18) 75%,rgba(5,18,29,.65) 100%),linear-gradient(90deg,rgba(5,18,29,.42),transparent 23%,transparent 78%,rgba(5,18,29,.34)),linear-gradient(0deg,rgba(5,18,29,.62),transparent 27%);z-index:1}
-.image-frame.hero-portrait{width:100%;height:100%;padding:0!important;margin:0;background:transparent!important;border:0!important;box-shadow:none!important;overflow:visible;mask-image:none;-webkit-mask-image:none}
 
 /* FINAL CORRECTION — compact focus strip; prevent overlap with hero text */
 
@@ -1912,5 +1911,72 @@
     justify-content: flex-end !important;
     align-items: flex-end !important;
     flex-direction: row !important;
+  }
+}
+
+
+/* =========================================
+   FINAL HERO PORTRAIT — RESPONSIVE FIX
+   Preserve original photograph and proportions
+========================================= */
+
+.hero .hero-image {
+  position: relative !important;
+  inset: auto !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: 100% !important;
+  max-width: 590px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 0 0 auto !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-self: end !important;
+  align-self: end !important;
+}
+
+.hero .hero-image .image-frame.hero-portrait {
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+}
+
+.hero .hero-image .image-frame.hero-portrait img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  .hero .hero-image {
+    width: 100% !important;
+    max-width: 500px !important;
+    margin: 0 auto !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .hero .hero-image {
+    width: 88% !important;
+    max-width: 360px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    align-self: center !important;
   }
 }
