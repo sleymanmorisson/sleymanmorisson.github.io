@@ -1692,7 +1692,7 @@
 @media (max-width: 380px) {
   .hero .hero-disciplines .wrap {
     grid-template-columns: 1fr !important;
-  }
+  }}
 }
 
 
