@@ -214,3 +214,426 @@
     font-size: 19px !important;
   }
 }
+
+/* =========================================
+   FINAL HERO RESTORATION
+   Restore approved cinematic composition
+========================================= */
+
+/* Restore the original layered hero layout */
+.hero {
+  display: block !important;
+  position: relative !important;
+  min-height: 790px !important;
+  height: auto !important;
+  overflow: hidden !important;
+  background:
+    radial-gradient(ellipse at 76% 42%, rgba(48,120,155,.22), transparent 42%),
+    linear-gradient(110deg, #071725 0%, #102532 58%, #071725 100%) !important;
+  color: #fff !important;
+}
+
+.hero-backdrop {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  opacity: .65 !important;
+  background:
+    linear-gradient(90deg, rgba(3,15,27,.94) 0%, rgba(3,15,27,.78) 38%, rgba(3,15,27,.22) 76%, rgba(3,15,27,.4) 100%),
+    linear-gradient(0deg, rgba(3,15,27,.7), transparent 35%),
+    url("assets/science-hero-bg.png") center 48% / cover no-repeat !important;
+  pointer-events: none;
+}
+
+/* Restore the two-column composition */
+.hero > .hero-inner {
+  position: relative !important;
+  z-index: 2 !important;
+  width: min(1460px, calc(100% - 80px)) !important;
+  min-height: 690px !important;
+  padding: 38px 0 105px !important;
+  margin: 0 auto !important;
+  display: grid !important;
+  grid-template-columns: 1.08fr .92fr !important;
+  grid-template-rows: auto 1fr auto !important;
+  align-items: center !important;
+  gap: 18px 30px !important;
+}
+
+/* Topline spans the complete composition */
+.hero-topline {
+  grid-column: 1 / -1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+  width: 100% !important;
+  position: relative;
+  z-index: 4;
+}
+
+.hero-topline p {
+  color: #f4f1e9 !important;
+  font-size: 11px !important;
+  letter-spacing: .13em !important;
+  font-weight: 700 !important;
+}
+
+.hero-topline-right {
+  color: #e7b35e !important;
+  text-align: right;
+}
+
+/* Align the SM monogram and identity */
+.hero-identity {
+  display: flex !important;
+  align-items: center !important;
+  gap: 22px !important;
+  margin: 0 0 28px !important;
+}
+
+.hero-monogram {
+  flex: 0 0 88px !important;
+  width: 88px !important;
+  min-height: 58px;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-right: 1px solid #dca84e !important;
+  color: #e7b35e !important;
+  font: 400 48px/1 Georgia, serif !important;
+}
+
+.hero-name {
+  color: #fff !important;
+  font: 800 clamp(27px, 3vw, 42px)/1.08 Manrope, sans-serif !important;
+  letter-spacing: -.035em !important;
+  margin: 0 0 5px !important;
+}
+
+.hero-brand {
+  color: #e7b35e !important;
+  font: italic 22px/1.2 Georgia, serif !important;
+  margin: 0 !important;
+}
+
+/* Headline extends naturally towards the portrait */
+.hero-copy {
+  position: relative !important;
+  z-index: 5 !important;
+  max-width: 760px !important;
+  grid-column: 1 !important;
+}
+
+.hero-statement {
+  position: relative !important;
+  z-index: 5 !important;
+  width: 760px !important;
+  max-width: calc(100% + 145px) !important;
+  color: #fff !important;
+  font: 500 clamp(39px, 4.5vw, 68px)/1.05 Georgia, serif !important;
+  letter-spacing: -.045em !important;
+  margin: 0 0 25px !important;
+}
+
+.hero-statement em {
+  color: #e7b35e !important;
+  font-weight: 400 !important;
+  white-space: nowrap;
+}
+
+.hero-intro {
+  max-width: 620px !important;
+  border-left: 3px solid #dca84e !important;
+  padding-left: 20px !important;
+  position: relative;
+  z-index: 5;
+}
+
+.hero-intro p {
+  color: #f0f2f3 !important;
+  font-size: 14px !important;
+  line-height: 1.65 !important;
+}
+
+.hero .hero-actions {
+  position: relative;
+  z-index: 5;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  gap: 18px !important;
+  margin: 25px 0 0 !important;
+}
+
+/* Blend the original portrait into the same background */
+.hero-image {
+  position: relative !important;
+  z-index: 2 !important;
+  grid-column: 2 !important;
+  grid-row: 2 !important;
+  width: 100% !important;
+  max-width: 590px !important;
+  justify-self: end !important;
+  align-self: stretch !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  padding: 0 !important;
+  margin: 0 -12px 0 0 !important;
+}
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 48% 45%, rgba(65,140,174,.22), transparent 68%);
+  filter: blur(22px);
+  pointer-events: none;
+}
+
+.image-frame.hero-portrait {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+.image-frame.hero-portrait img {
+  display: block !important;
+  width: 100% !important;
+  height: 570px !important;
+  object-fit: cover !important;
+  object-position: center 25% !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 15%, black 88%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, black 15%, black 88%, transparent 100%);
+}
+
+.image-frame.hero-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(0deg, rgba(4,17,28,.55), transparent 28%);
+}
+
+.hero-image .image-note {
+  z-index: 6;
+  right: 0 !important;
+  bottom: 12px !important;
+  background: rgba(5,20,32,.8) !important;
+  color: #e7b35e !important;
+}
+
+/* Restore all five focus areas at the bottom */
+.hero > .hero-disciplines {
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  z-index: 8 !important;
+  margin: 0 !important;
+  background: rgba(3,16,28,.88) !important;
+  border-top: 1px solid rgba(220,168,78,.55);
+  border-bottom: 1px solid rgba(220,168,78,.2);
+  backdrop-filter: blur(9px);
+}
+
+.hero-disciplines .wrap {
+  width: min(1460px, calc(100% - 80px)) !important;
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  align-items: center !important;
+  gap: 0 !important;
+  padding: 0 !important;
+}
+
+.hero-disciplines .wrap > div {
+  min-width: 0;
+  min-height: 78px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  padding: 10px 14px !important;
+  border-right: 1px solid rgba(220,168,78,.6);
+  font-size: 11px !important;
+}
+
+.hero-disciplines .wrap > div:last-child {
+  border-right: 0 !important;
+}
+
+.hero-disciplines .discipline-icon {
+  flex: 0 0 35px;
+  min-width: 35px !important;
+  color: #e8b257 !important;
+  font-size: 27px !important;
+  text-align: center;
+}
+
+.hero-disciplines span {
+  color: #f2f3f4 !important;
+  font: 500 11px/1.4 Manrope, sans-serif !important;
+}
+
+.hero-scroll {
+  z-index: 5 !important;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero {
+    min-height: 0 !important;
+  }
+
+  .hero > .hero-inner {
+    width: calc(100% - 44px) !important;
+    min-height: 0 !important;
+    grid-template-columns: 1fr .8fr !important;
+    padding: 35px 0 125px !important;
+    gap: 18px !important;
+  }
+
+  .hero-statement {
+    width: auto !important;
+    max-width: 100% !important;
+    font-size: clamp(32px, 4vw, 46px) !important;
+  }
+
+  .hero-statement em {
+    white-space: normal;
+  }
+
+  .image-frame.hero-portrait img {
+    height: 450px !important;
+  }
+
+  .hero-disciplines .wrap {
+    width: calc(100% - 30px) !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .hero-disciplines .wrap > div {
+    min-height: 58px !important;
+    padding: 8px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .hero > .hero-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: calc(100% - 34px) !important;
+    padding: 28px 0 20px !important;
+    gap: 18px !important;
+  }
+
+  .hero-topline {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
+  }
+
+  .hero-topline p {
+    font-size: 8px !important;
+  }
+
+  .hero-identity {
+    gap: 12px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .hero-monogram {
+    flex-basis: 60px !important;
+    width: 60px !important;
+    font-size: 36px !important;
+  }
+
+  .hero-name {
+    font-size: 25px !important;
+  }
+
+  .hero-brand {
+    font-size: 19px !important;
+  }
+
+  .hero-statement {
+    width: auto !important;
+    max-width: 100% !important;
+    font-size: 37px !important;
+    margin-bottom: 17px !important;
+  }
+
+  .hero-statement em {
+    white-space: normal;
+  }
+
+  .hero-intro {
+    padding-left: 13px !important;
+  }
+
+  .hero-intro p {
+    font-size: 12px !important;
+    line-height: 1.58 !important;
+  }
+
+  .hero .hero-actions {
+    flex-wrap: wrap !important;
+    gap: 9px !important;
+  }
+
+  .hero-image {
+    width: 88% !important;
+    max-width: 360px !important;
+    align-self: center !important;
+    margin: 0 !important;
+  }
+
+  .image-frame.hero-portrait img {
+    height: 360px !important;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .hero > .hero-disciplines {
+    position: relative !important;
+    margin-top: 8px !important;
+  }
+
+  .hero-disciplines .wrap {
+    width: calc(100% - 28px) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .hero-disciplines .wrap > div {
+    min-height: 58px !important;
+    padding: 7px 5px !important;
+    border-bottom: 1px solid rgba(220,168,78,.25);
+  }
+
+  .hero-disciplines .wrap > div:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .hero-disciplines .wrap > div:last-child {
+    grid-column: 1 / -1;
+    border-bottom: 0;
+  }
+
+  .hero-disciplines span {
+    font-size: 9px !important;
+  }
+
+  .hero-disciplines .discipline-icon {
+    font-size: 21px !important;
+  }
+}
