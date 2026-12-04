@@ -1818,3 +1818,27 @@
     right: 0 !important;
   }
 }
+
+
+/* TOPLINE ALIGNMENT CORRECTION */
+.hero .hero-topline {
+  position: relative !important;
+  left: auto !important;
+  right: auto !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  transform: none !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+}
+
+/* PORTRAIT POSITION CORRECTION */
+.hero .image-frame.hero-portrait img,
+.hero .hero-portrait img {
+  object-fit: contain !important;
+  object-position: center top !important;
+  transform: none !important;
+}
