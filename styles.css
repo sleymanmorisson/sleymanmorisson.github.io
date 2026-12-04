@@ -214,3 +214,28 @@
 .central-oil-photo > img { display:block; width:100%; height:330px; object-fit:cover; object-position:center 35%; }
 .central-oil-photo .company-logo-panel img { width:100%; height:86px; object-fit:contain; object-position:center; }
 @media (max-width:600px) { .institution-logo { flex-basis:46px; width:46px; height:46px; max-width:46px; } .kuhis-logo { flex-basis:50px; width:50px; height:50px; max-width:50px; } .central-oil-photo > img { height:240px; } }
+
+/* Language cards: coordinated editorial treatment for the existing navy/gold identity. */
+.language-section{margin-top:64px;padding:34px;background:linear-gradient(135deg,#14232d 0%,#1b303a 100%);color:#fff;position:relative;overflow:hidden}
+.language-section:after{content:'Aa';position:absolute;right:22px;top:-48px;font:italic 190px/1 Georgia,serif;color:rgba(197,164,109,.055);pointer-events:none}
+.language-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;position:relative;z-index:1;margin-bottom:26px}
+.language-heading h3{font:500 clamp(25px,3vw,36px)/1.2 Manrope;margin:10px 0 0;color:#fff}
+.language-heading h3 em{font:italic 400 1em Georgia,serif;color:var(--gold)}
+.language-heading>p{max-width:340px;color:#bdc8cc;font-size:12px;line-height:1.8;margin:0}
+.language-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;position:relative;z-index:1}
+.language-card{position:relative;min-height:205px;padding:22px 18px 18px;background:rgba(255,255,255,.045);border:1px solid rgba(215,192,151,.22);transition:transform .25s ease,border-color .25s ease,background .25s ease;overflow:hidden}
+.language-card:hover{transform:translateY(-5px);border-color:rgba(215,192,151,.72);background:rgba(255,255,255,.085)}
+.language-index{position:absolute;right:15px;top:15px;color:#bda77e;font:600 9px Manrope;letter-spacing:.12em}
+.language-symbol{width:43px;height:43px;display:grid;place-items:center;border:1px solid rgba(215,192,151,.55);border-radius:50%;color:var(--gold);font:600 13px Manrope;margin-bottom:19px}
+.language-card:nth-child(2) .language-symbol{font:22px Georgia,serif}
+.language-card h4{font:600 18px Manrope;color:#fff;margin:0 0 7px}
+.language-card p{font-size:11px;line-height:1.65;color:#c0cbd0;min-height:36px;margin:0 0 14px}
+.language-level{display:block;height:3px;background:rgba(255,255,255,.13);margin:0 0 9px;overflow:hidden}
+.language-level i{display:block;height:100%;background:linear-gradient(90deg,#9d8154,#dfc79e)}
+.language-card small{font-size:7px;letter-spacing:.12em;color:#bca77e;line-height:1.5;display:block}
+.project-meta{font:600 9px Manrope!important;letter-spacing:.1em;color:#92764d!important;margin:3px 0 12px!important}
+.project-meta span{padding:0 5px;color:#b7a17b}
+.publication-note{margin-top:10px!important;font-size:10px!important}
+.publication-separator{color:#a58a5b;font-size:12px}
+@media(max-width:900px){.language-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.language-section{padding:25px 18px;margin-top:45px}.language-heading{display:block}.language-heading>p{margin-top:12px}.language-grid{gap:9px}.language-card{padding:18px 14px;min-height:195px}.language-card h4{font-size:16px}.language-card p{font-size:10px}.language-card small{font-size:6px}}
