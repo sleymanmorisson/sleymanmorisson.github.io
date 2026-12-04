@@ -1752,3 +1752,69 @@
 }
 
 /* HOMEPAGE FINAL FIX — SULEMANA */
+  /* HOMEPAGE PORTRAIT AND ALIGNMENT CORRECTIONS */
+
+/* Prevent the upper slogans from being pushed off-screen */
+.hero .hero-topline {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  width: 100% !important;
+  gap: 10px 20px !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.hero .hero-topline p {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+.hero .hero-topline-right {
+  margin-left: auto !important;
+  text-align: right !important;
+}
+
+/* Restore the portrait's original proportions */
+.hero .image-frame.hero-portrait {
+  overflow: visible !important;
+}
+
+.hero .image-frame.hero-portrait img,
+.hero .hero-portrait img {
+  object-fit: contain !important;
+  object-position: center top !important;
+  transform: none !important;
+  filter: none !important;
+  opacity: 1 !important;
+  max-height: none !important;
+  height: auto !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+/* Correct portrait caption positioning */
+.hero .image-note {
+  right: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Smaller screens */
+@media (max-width: 650px) {
+  .hero .hero-topline {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .hero .hero-topline-right {
+    margin-left: 0 !important;
+    text-align: left !important;
+  }
+
+  .hero .image-note {
+    right: 0 !important;
+  }
+}
