@@ -25,7 +25,15 @@
 
 /* Portfolio corrections: blend the original portrait with the scientific hero background. */
 .hero{background:radial-gradient(ellipse at 76% 42%,rgba(47,113,143,.22),transparent 36%),linear-gradient(115deg,#0d1b25 0%,#142b38 58%,#0b1720 100%);color:#f8f6ef;overflow:hidden}
-.hero-backdrop{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(9,20,29,.88) 0%,rgba(9,20,29,.45) 55%,rgba(9,20,29,.25) 100%),url("assets/science-hero-bg.png");background-size:cover;background-position:center;opacity:.55;pointer-events:none}
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse at 76% 42%, rgba(47,113,143,.22), transparent 36%),
+    linear-gradient(115deg, #0d1b25 0%, #142b38 58%, #0b1720 100%);
+  pointer-events: none;
+}
 .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:64px}
 .hero-copy{position:relative;z-index:2}
 .hero-name{font:800 clamp(34px,4.2vw,58px)/1.05 Manrope,sans-serif;letter-spacing:-.055em;color:#fff;margin:18px 0 4px}
@@ -640,163 +648,631 @@
 
 
 
-/* =========================================
-   HOMEPAGE HERO — FINAL REFINEMENTS
-========================================= */
 
-/* Balanced 50/50 hero composition */
+/* =====================================================
+   HOMEPAGE HERO — COMPLETE APPROVED DESIGN
+   Full-bleed portrait | Editorial headline | Gold details
+===================================================== */
+
+/* MAIN HERO */
+.hero {
+  display: block;
+  position: relative;
+  min-height: 790px;
+  padding: 0;
+  overflow: hidden;
+  isolation: isolate;
+  color: #fffdf8;
+  background: #061625;
+}
+
+/* SCIENTIFIC BACKGROUND */
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(2,12,23,.97) 0%,
+      rgba(3,17,31,.91) 36%,
+      rgba(3,17,31,.64) 66%,
+      rgba(3,17,31,.35) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(2,12,23,.75),
+      transparent 38%
+    ),
+    url('assets/science-hero-bg.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 76% 42%,
+      rgba(30,130,190,.16),
+      transparent 45%
+    );
+}
+
+/* MAIN HERO CONTENT AREA */
 .hero > .hero-inner {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
-  column-gap: 0 !important;
-  width: min(1460px, calc(100% - 80px)) !important;
+  position: relative;
+  width: 100%;
+  max-width: none;
+  min-height: 790px;
+  margin: 0;
+  padding: 35px clamp(30px, 5.5vw, 88px) 125px;
+  display: block;
 }
 
-/* Text occupies the left half */
-.hero .hero-copy {
-  width: 100% !important;
-  max-width: 100% !important;
-  z-index: 5 !important;
-  padding-right: 0 !important;
+/* TOP TAGLINES */
+.hero-topline {
+  position: relative;
+  z-index: 7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  width: 100%;
 }
 
-/* Headline extends towards the portrait */
-.hero .hero-statement {
-  width: calc(100% + 110px) !important;
-  max-width: none !important;
-  position: relative !important;
-  z-index: 6 !important;
+.hero-topline p {
+  margin: 0;
+  font-family: Manrope, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .17em;
 }
 
-/* Original portrait occupies the right half */
-.hero .hero-image {
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  justify-self: stretch !important;
-  z-index: 2 !important;
+.hero-topline-left {
+  color: #e5b35d;
 }
 
-.hero .hero-portrait img {
-  width: 100% !important;
-  height: 570px !important;
-  object-fit: cover !important;
-  object-position: center 25% !important;
+.hero-topline-right {
+  color: #c5a46d;
+  text-align: right;
+}
+
+.hero-topline-left i,
+.hero-topline-right i {
+  display: inline-block;
+  width: 29px;
+  height: 1px;
+  margin-right: 10px;
+  vertical-align: middle;
+  background: #c5a46d;
+}
+
+/* LEFT TEXT AREA */
+.hero-copy {
+  position: relative;
+  z-index: 6;
+  width: min(790px, 78vw);
+  max-width: none;
+  margin-top: 65px;
+}
+
+/* NAME AND BRAND */
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.hero-monogram {
+  color: #e7b35e;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  border-right: 1px solid rgba(197,164,109,.65);
+  padding-right: 15px;
+}
+
+.hero-name {
+  font: 700 clamp(30px, 3.5vw, 48px)/1.05 Georgia, serif;
+  letter-spacing: -.025em;
+  color: #fffdf8;
+  margin: 0;
+}
+
+.hero-brand {
+  font: italic 22px/1.2 Georgia, serif;
+  color: #e7b35e;
+  margin: 5px 0 0;
+}
+
+/* MAIN HEADLINE */
+.hero-statement {
+  position: relative;
+  z-index: 9;
+  width: max-content;
+  max-width: none;
+  margin: 0 0 26px;
+  font: italic 500 clamp(40px, 4.4vw, 64px)/1.04 Georgia, serif;
+  letter-spacing: -.035em;
+  color: #fffdf8;
+}
+
+.hero-statement em {
+  display: block;
+  white-space: nowrap;
+  color: #e7b35e;
+  font-style: italic;
+  font-weight: 600;
+}
+
+/* GOLD UNDERLINE — HTML SPAN WILL BE ADDED */
+.hero-statement .innov-underline {
+  border-bottom: 3px solid #c5a46d;
+  padding-bottom: 2px;
+}
+
+/* INTRODUCTION */
+.hero-intro {
+  position: relative;
+  z-index: 6;
+  max-width: 600px;
+  border-left: 3px solid #dca84e;
+  padding-left: 20px;
+}
+
+.hero-intro p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #e5e9eb;
+  margin: 0 0 12px;
+}
+
+.hero-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* ACTION BUTTONS */
+.hero .hero-actions {
+  position: relative;
+  z-index: 7;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 25px 0 0;
+}
+
+.hero .button {
+  font-size: 12px;
+}
+
+.hero .primary {
+  background: #e7b04e;
+  color: #10202b;
+  border-radius: 28px;
+  padding: 13px 23px;
+}
+
+.hero .primary span {
+  color: #10202b;
+}
+
+.hero .text-button {
+  color: #fff;
+  border: 1px solid #dca84e;
+  border-radius: 28px;
+  padding: 12px 20px;
+}
+
+/* =====================================================
+   FULL-BLEED MEDICAL-SCHOOL PORTRAIT
+===================================================== */
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 90px;
+  z-index: 2;
+  width: 57%;
+  max-width: none;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-portrait,
+.hero-image .image-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.hero-portrait img,
+.hero-image .image-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 25%;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  filter: none;
+
+  /* Blend portrait into the navy background */
   -webkit-mask-image: linear-gradient(
-    to right, transparent 0%, black 13%, black 100%
-  ) !important;
+    to right,
+    transparent 0%,
+    rgba(0,0,0,.35) 12%,
+    rgba(0,0,0,.85) 30%,
+    #000 48%
+  );
+
   mask-image: linear-gradient(
-    to right, transparent 0%, black 13%, black 100%
-  ) !important;
+    to right,
+    transparent 0%,
+    rgba(0,0,0,.35) 12%,
+    rgba(0,0,0,.85) 30%,
+    #000 48%
+  );
 }
 
-/* Clickable scroll prompt */
-.hero .hero-scroll {
-  display: inline-flex !important;
-  width: fit-content !important;
-  text-decoration: none !important;
-  cursor: pointer !important;
+/* Remove the old portrait overlay and frame */
+.hero-portrait:after,
+.hero-image .image-frame:after {
+  display: none;
 }
 
-/* Clickable focus-area strip */
-.hero .hero-disciplines .wrap > a {
+/* IMAGE INDEX */
+.hero-image .image-index {
+  position: absolute;
+  z-index: 3;
+  bottom: 18px;
+  left: 24px;
+  color: #f2d9ad;
+  background: rgba(5,20,32,.55);
+  padding: 5px 9px;
+  font-size: 9px;
+}
+
+/* SUPPORTING GOLD STATEMENT */
+.hero-image .image-note {
+  position: absolute;
+  z-index: 5;
+  right: 35px;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #e7b35e;
+  font: italic 600 15px/1.4 Georgia, serif;
+  letter-spacing: .01em;
+}
+
+/* Retain the large gold dot */
+.hero-image .gold-dot {
+  display: inline-block;
+  flex: 0 0 11px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  margin: 0;
+  background: #c5a46d;
+}
+
+/* REMOVE OLD DECORATIVE LABEL IF PRESENT */
+.hero-image .orbit-label {
+  color: #efbd67;
+}
+
+/* SCROLL PROMPT */
+.hero-scroll {
+  position: absolute;
+  z-index: 8;
+  left: clamp(30px, 5.5vw, 88px);
+  bottom: 112px;
+  color: #e6e9eb;
+  font-size: 9px;
+  letter-spacing: .2em;
+}
+
+.hero-scroll span {
+  color: #e7b35e;
+  margin-left: 12px;
+}
+
+/* =====================================================
+   FIVE-AREA NAVIGATION STRIP
+===================================================== */
+
+.hero-disciplines {
+  position: absolute;
+  z-index: 12;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  min-height: 90px;
+  background: rgba(2,14,26,.94);
+  border-top: 1px solid rgba(218,171,94,.55);
+  border-bottom: 1px solid rgba(218,171,94,.2);
+  backdrop-filter: blur(9px);
+}
+
+.hero-disciplines .wrap {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  width: 100%;
+  max-width: none;
+  min-height: 90px;
+  margin: 0;
+  padding: 0 clamp(20px, 4vw, 65px);
+}
+
+.hero-disciplines .wrap > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
   min-width: 0;
-  min-height: 88px;
-  display: flex !important;
-  align-items: center !important;
-  gap: 15px !important;
-  padding: 12px 18px !important;
-  color: #f2f3f4 !important;
-  text-decoration: none !important;
-  border-right: 2px solid rgba(220,168,78,.65);
-  transition: background .25s ease, color .25s ease;
+  min-height: 90px;
+  padding: 12px 14px;
+  border-right: 1px solid rgba(220,168,78,.55);
+  transition: background .25s ease;
 }
 
-.hero .hero-disciplines .wrap > a:last-child {
-  border-right: 0 !important;
+.hero-disciplines .wrap > a:first-child {
+  padding-left: 5px;
 }
 
-.hero .hero-disciplines .wrap > a:hover {
+.hero-disciplines .wrap > a:last-child {
+  border-right: 0;
+}
+
+.hero-disciplines .wrap > a:hover {
   background: rgba(197,164,109,.09);
 }
 
-.hero .hero-disciplines .discipline-icon {
-  flex: 0 0 42px !important;
-  min-width: 42px !important;
-  font-size: 31px !important;
-  text-align: center !important;
+.discipline-icon {
+  flex: 0 0 32px;
+  min-width: 32px;
+  color: #e8b257;
+  font: 700 25px Georgia, serif;
+  text-align: center;
 }
 
-.hero .hero-disciplines .wrap > a span {
-  color: #f2f3f4 !important;
-  font: 600 12px/1.5 Manrope, sans-serif !important;
+.hero-disciplines .wrap > a span {
+  color: #f2f3f4;
+  font: 500 10px/1.5 Manrope, sans-serif;
 }
 
-/* Tablet layout */
-@media (max-width: 900px) {
+/* Hide the duplicate strip below the hero */
+.hero + .discipline-band {
+  display: none;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1050px) {
   .hero > .hero-inner {
-    width: calc(100% - 40px) !important;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
-    column-gap: 12px !important;
+    padding-left: 35px;
+    padding-right: 35px;
   }
 
-  .hero .hero-statement {
-    width: calc(100% + 35px) !important;
-    font-size: clamp(34px, 4.5vw, 48px) !important;
+  .hero-copy {
+    width: 82vw;
   }
 
-  .hero .hero-portrait img {
-    height: 450px !important;
+  .hero-statement {
+    font-size: clamp(38px, 4.5vw, 52px);
   }
 
-  .hero .hero-disciplines .wrap > a {
-    border-right: 0;
-    border-bottom: 1px solid rgba(220,168,78,.4);
+  .hero-image {
+    width: 59%;
+  }
+
+  .hero-disciplines .wrap {
+    padding: 0 14px;
+  }
+
+  .hero-disciplines .wrap > a {
+    gap: 7px;
+    padding: 10px 7px;
+  }
+
+  .hero-disciplines .wrap > a span {
+    font-size: 9px;
+  }
+
+  .discipline-icon {
+    min-width: 25px;
+    flex-basis: 25px;
+    font-size: 21px;
   }
 }
 
-/* Mobile layout */
-@media (max-width: 600px) {
+
+/* =====================================================
+   MOBILE AND SMALL TABLET
+===================================================== */
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 0;
+    overflow: hidden;
+  }
+
   .hero > .hero-inner {
-    display: flex !important;
-    flex-direction: column !important;
-    width: calc(100% - 34px) !important;
+    min-height: 0;
+    padding: 30px 25px 35px;
   }
 
-  .hero .hero-statement {
-    width: 100% !important;
-    max-width: 100% !important;
+  .hero-topline {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
   }
 
-  .hero .hero-image {
-    width: 100% !important;
-    max-width: 360px !important;
-    align-self: center !important;
+  .hero-topline p {
+    font-size: 9px;
   }
 
-  .hero .hero-portrait img {
-    height: auto !important;
-    max-height: none !important;
-    -webkit-mask-image: none !important;
-    mask-image: none !important;
+  .hero-topline-right {
+    align-self: flex-end;
   }
 
-  .hero .hero-disciplines .wrap > a {
-    min-height: 65px;
-    padding: 8px 5px !important;
-    gap: 8px !important;
+  .hero-copy {
+    width: 100%;
+    margin-top: 42px;
   }
 
-  .hero .hero-disciplines .wrap > a:nth-child(2n) {
+  .hero-name {
+    font-size: clamp(28px, 6vw, 40px);
+  }
+
+  .hero-brand {
+    font-size: 20px;
+  }
+
+  .hero-statement {
+    width: auto;
+    max-width: 100%;
+    font-size: clamp(36px, 7vw, 50px);
+  }
+
+  .hero-statement em {
+    white-space: normal;
+  }
+
+  .hero-intro {
+    max-width: 100%;
+  }
+
+  .hero-image {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 430px;
+    margin-top: 35px;
+  }
+
+  .hero-image .image-note {
+    right: 15px;
+    bottom: 15px;
+    font-size: 13px;
+  }
+
+  .hero-image .image-index {
+    left: 15px;
+    bottom: 15px;
+  }
+
+  .hero-portrait img,
+  .hero-image .image-frame img {
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0,0,0,.5) 10%,
+      #000 25%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0,0,0,.5) 10%,
+      #000 25%
+    );
+  }
+
+  .hero-scroll {
+    display: none;
+  }
+
+  .hero-disciplines {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    right: auto;
+  }
+
+  .hero-disciplines .wrap {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0 12px;
+  }
+
+  .hero-disciplines .wrap > a {
+    justify-content: flex-start;
+    min-height: 70px;
+    border-right: 1px solid rgba(220,168,78,.4);
+    border-bottom: 1px solid rgba(220,168,78,.35);
+    padding: 10px;
+  }
+
+  .hero-disciplines .wrap > a:nth-child(2n) {
     border-right: 0;
   }
 
-  .hero .hero-disciplines .wrap > a span {
-    font-size: 10px !important;
+  .hero-disciplines .wrap > a:last-child {
+    grid-column: 1 / -1;
+    border-right: 0;
+  }
+}
+
+/* SMALL PHONES */
+@media (max-width: 420px) {
+  .hero > .hero-inner {
+    padding-left: 18px;
+    padding-right: 18px;
   }
 
-  .hero .hero-disciplines .discipline-icon {
-    flex-basis: 30px !important;
-    min-width: 30px !important;
-    font-size: 23px !important;
+  .hero-statement {
+    font-size: 35px;
+  }
+
+  .hero-identity {
+    gap: 10px;
+  }
+
+  .hero-name {
+    font-size: 26px;
+  }
+
+  .hero-brand {
+    font-size: 18px;
+  }
+
+  .hero-image {
+    height: 350px;
+  }
+
+  .hero-disciplines .wrap > a span {
+    font-size: 9px;
+  }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  .hero-disciplines .wrap > a {
+    transition: none;
   }
 }
