@@ -1276,3 +1276,421 @@
     transition: none;
   }
 }
+
+
+
+/* =====================================================
+   FINAL INTEGRATED HOMEPAGE CORRECTION
+   Portrait, typography, buttons, taglines and focus strip
+   Original photograph and other website sections retained
+===================================================== */
+
+.hero {
+  position: relative !important;
+  display: block !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  isolation: isolate;
+  background: #071725 !important;
+  color: #fffdf8 !important;
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 76% 42%, rgba(92,156,178,.19), transparent 43%),
+    radial-gradient(ellipse at 67% 78%, rgba(197,164,109,.10), transparent 40%),
+    linear-gradient(115deg, #101820 0%, #172832 56%, #101820 100%);
+}
+
+.hero > .hero-inner {
+  position: relative;
+  z-index: 1;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: clamp(690px, calc(100svh - 82px), 790px) !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 clamp(28px, 5.2vw, 82px) 75px !important;
+  display: block !important;
+  overflow: visible !important;
+}
+
+/* Both upper taglines */
+
+.hero .hero-topline {
+  position: absolute;
+  top: 30px;
+  left: clamp(28px, 5.2vw, 82px);
+  right: clamp(28px, 5.2vw, 82px);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  margin: 0 !important;
+}
+
+.hero .hero-topline p {
+  color: #c5a46d !important;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.hero .hero-topline i {
+  display: inline-block;
+  width: 27px;
+  height: 2px;
+  margin-right: 10px;
+  background: #c5a46d !important;
+}
+
+/* Main headline and supporting copy */
+
+.hero .hero-copy {
+  position: relative;
+  z-index: 4;
+  width: min(790px, 72vw);
+  max-width: none !important;
+  margin: 0;
+  padding: 135px 0 25px !important;
+}
+
+.hero .hero-identity {
+  margin-bottom: 28px !important;
+}
+
+.hero .hero-statement {
+  position: relative;
+  z-index: 4;
+  max-width: none !important;
+  font-size: clamp(47px, 5.1vw, 72px) !important;
+  line-height: 1.08 !important;
+  margin: 0 0 22px !important;
+  letter-spacing: -1.8px;
+  color: #fffdf8 !important;
+}
+
+.hero .hero-statement em {
+  color: #c5a46d !important;
+  font-style: italic;
+  white-space: nowrap;
+}
+
+.hero .innov-underline {
+  border-bottom: 3px solid #c5a46d;
+  padding-bottom: 2px;
+}
+
+.hero .hero-intro {
+  position: relative;
+  z-index: 4;
+  max-width: 570px !important;
+  padding-left: 16px;
+  background: transparent !important;
+}
+
+.hero .hero-intro p {
+  color: #d2dce0 !important;
+  font-size: 13px !important;
+  line-height: 1.75 !important;
+}
+
+/* Separate, clearly visible action buttons */
+
+.hero .hero-actions {
+  display: flex !important;
+  align-items: center;
+  flex-wrap: wrap !important;
+  gap: 18px 25px !important;
+  margin: 27px 0 0 !important;
+}
+
+.hero .hero-actions .button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-height: 48px;
+  margin: 0 !important;
+  padding: 13px 19px !important;
+  font-size: 11px !important;
+  line-height: 1.3;
+  white-space: nowrap;
+  border: 1px solid #c5a46d;
+}
+
+.hero .hero-actions .primary {
+  background: #c5a46d !important;
+  color: #101820 !important;
+}
+
+.hero .hero-actions .primary span {
+  color: #101820 !important;
+}
+
+.hero .hero-actions .text-button {
+  background: rgba(5,18,29,.65) !important;
+  color: #e8c98f !important;
+  border: 1px solid rgba(197,164,109,.75) !important;
+}
+
+/* Larger original portrait, extending to the right edge */
+
+.hero .hero-image {
+  position: absolute !important;
+  z-index: 2;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 62% !important;
+  max-width: none !important;
+  height: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero .image-frame.hero-portrait {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.hero .image-frame.hero-portrait img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center 24% !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0,0,0,.25) 12%,
+    rgba(0,0,0,.85) 31%,
+    #000 48%
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0,0,0,.25) 12%,
+    rgba(0,0,0,.85) 31%,
+    #000 48%
+  );
+}
+
+/* Gold supporting statement and prominent dot */
+
+.hero .image-note {
+  position: absolute !important;
+  right: 5%;
+  bottom: 25px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #e8c98f !important;
+  font: italic 16px/1.5 Georgia, serif;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+.hero .gold-dot {
+  display: inline-block;
+  flex: 0 0 11px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #c5a46d;
+}
+
+/* Scroll prompt */
+
+.hero .hero-scroll {
+  position: absolute !important;
+  z-index: 5;
+  left: 0;
+  bottom: 20px;
+  padding: 0 !important;
+  color: #c5d0d4;
+}
+
+/* Five focus areas — correct HTML selectors */
+
+.hero > .hero-disciplines {
+  position: relative !important;
+  z-index: 5;
+  width: 100%;
+  margin: 0 !important;
+  background: rgba(4,16,27,.88) !important;
+  border-top: 1px solid rgba(197,164,109,.45);
+}
+
+.hero .hero-disciplines .wrap {
+  width: min(1440px, calc(100% - 64px)) !important;
+  margin: 0 auto;
+  padding: 22px 0 !important;
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 18px !important;
+}
+
+.hero .hero-disciplines .wrap > div {
+  min-width: 0;
+  display: flex !important;
+  align-items: center;
+  gap: 14px !important;
+  padding: 12px 10px;
+  color: #f0ece3 !important;
+  font-size: 14px !important;
+  font-weight: 600;
+  line-height: 1.5 !important;
+}
+
+.hero .hero-disciplines .discipline-icon {
+  flex: 0 0 auto;
+  color: #d5b477 !important;
+  font-size: 34px !important;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.hero .hero-disciplines .wrap > div span {
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .hero > .hero-inner {
+    min-height: 0 !important;
+    padding: 32px 28px 35px !important;
+    display: flex !important;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .hero .hero-topline {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-bottom: 5px !important;
+  }
+
+  .hero .hero-copy {
+    width: 100%;
+    padding: 0 !important;
+  }
+
+  .hero .hero-statement {
+    font-size: clamp(42px, 6vw, 60px) !important;
+  }
+
+  .hero .hero-image {
+    position: relative !important;
+    inset: auto;
+    width: 100% !important;
+    max-width: 760px !important;
+    height: min(70vw, 540px);
+    margin: 0 auto !important;
+  }
+
+  .hero .image-frame.hero-portrait img {
+    object-fit: contain !important;
+    object-position: center center !important;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 90%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 90%, transparent 100%);
+  }
+
+  .hero .hero-disciplines .wrap {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .hero .hero-topline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .hero .hero-topline p {
+    font-size: 9px;
+  }
+
+  .hero .hero-statement {
+    font-size: clamp(37px, 10vw, 53px) !important;
+  }
+
+  .hero .hero-statement em {
+    white-space: normal;
+  }
+
+  .hero .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px !important;
+  }
+
+  .hero .hero-image {
+    height: clamp(350px, 100vw, 480px);
+  }
+
+  .hero .image-note {
+    font-size: 13px;
+    bottom: 12px;
+  }
+
+  .hero .hero-disciplines .wrap {
+    width: calc(100% - 32px) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+
+  .hero .hero-disciplines .wrap > div {
+    padding: 10px 5px;
+    gap: 10px !important;
+  }
+
+  .hero .hero-disciplines .discipline-icon {
+    font-size: 28px !important;
+  }
+
+  .hero .hero-disciplines .wrap > div span {
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero .hero-disciplines .wrap {
+    grid-template-columns: 1fr !important;
+  }
+}
