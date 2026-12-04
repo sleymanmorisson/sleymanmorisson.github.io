@@ -1694,3 +1694,59 @@
     grid-template-columns: 1fr !important;
   }
 }
+
+
+  /* FINAL HOMEPAGE ALIGNMENT AND PORTRAIT CORRECTION */
+
+/* Correct the upper slogans */
+.hero .hero-topline {
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+
+.hero .hero-topline p {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.hero .hero-topline-right {
+  margin-left: auto;
+  text-align: right;
+}
+
+/* Show the complete original portrait */
+.hero .image-frame.hero-portrait {
+  overflow: visible !important;
+}
+
+.hero .image-frame.hero-portrait img {
+  object-fit: contain !important;
+  object-position: center bottom !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+}
+
+/* Bring the supporting caption inward */
+.hero .image-note {
+  right: 12% !important;
+  max-width: 85%;
+}
+
+/* Keep the portrait and text properly aligned on smaller screens */
+@media (max-width: 650px) {
+  .hero .hero-topline {
+    align-items: flex-start !important;
+  }
+
+  .hero .hero-topline-right {
+    margin-left: 0;
+    text-align: left;
+  }
+
+  .hero .image-note {
+    right: 5% !important;
+  }
+}
