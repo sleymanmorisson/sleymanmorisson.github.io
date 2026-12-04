@@ -1914,3 +1914,50 @@
   }
 }
 
+
+/* PORTRAIT AND COMPANY LOGO CORRECTION */
+
+.hero .hero-image {
+  width: 100% !important;
+  max-width: 560px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 auto !important;
+  align-self: center !important;
+  overflow: visible !important;
+}
+
+.hero .image-frame.hero-portrait {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  overflow: visible !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+}
+
+.hero .image-frame.hero-portrait img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+  transform: none !important;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+}
+
+/* Keep JAASGROW and Central Oil Mills logos proportional */
+.venture-photo-branded .company-logo-panel img {
+  display: block !important;
+  width: auto !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: 78px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+}
