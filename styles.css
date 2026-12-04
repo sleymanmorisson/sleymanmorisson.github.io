@@ -1849,3 +1849,27 @@
   grid-column: 1 / -1 !important;
   width: 100% !important;
 }
+
+]
+/* HOMEPAGE — TOP SLOGAN ALIGNMENT AND VISIBILITY */
+.hero .hero-topline {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: center !important;
+  width: 100% !important;
+  text-align: right !important;
+}
+
+.hero .hero-topline-right {
+  color: #e4c58e !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  text-align: right !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  text-shadow: 0 1px 12px rgba(197, 164, 109, 0.28) !important;
+}
+
+.hero .hero-topline-left {
+  display: none !important;
+}
