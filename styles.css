@@ -1842,3 +1842,10 @@
   object-position: center top !important;
   transform: none !important;
 }
+
+
+/* Make the homepage slogan span the full width */
+.hero .hero-topline {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+}
