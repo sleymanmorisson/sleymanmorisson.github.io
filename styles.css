@@ -2645,4 +2645,34 @@ transform-origin: center bottom !important;
 }
 
 
+/* Homepage certificate shortcut */
+.hero-certificate-link {
+  margin-top: 24px;
+}
+
+.hero-certificate-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border: 1px solid #B8893D;
+  color: #B8893D;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.hero-certificate-link a:hover {
+  background: #B8893D;
+  color: #101820;
+}
+
+.hero-certificate-link a span {
+  font-size: 16px;
+}
+
+
+
 
