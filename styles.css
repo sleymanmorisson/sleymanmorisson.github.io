@@ -3760,7 +3760,29 @@ transform-origin: center bottom !important;
   }
 }
 
+/* Health Pulse — profile photograph sizing */
+.engagement-card .health-pulse-photo {
+  flex: 0 0 210px !important;
+  width: 210px !important;
+  height: 220px !important;
+  overflow: hidden;
+}
 
+.engagement-card .health-pulse-photo img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center;
+}
+
+@media (max-width: 600px) {
+  .engagement-card .health-pulse-photo {
+    flex: 0 0 180px !important;
+    width: 180px !important;
+    height: 200px !important;
+  }
+}
 
 
 
