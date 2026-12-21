@@ -3180,3 +3180,52 @@ transform-origin: center bottom !important;
 }
 
 
+
+/* FINAL PORTRAIT HEIGHT AND POSITION FIX */
+
+.hero {
+  position: relative !important;
+  min-height: calc(100vh - 60px) !important;
+}
+
+.hero > .hero-inner {
+  position: relative !important;
+  min-height: calc(100vh - 145px) !important;
+}
+
+.hero .hero-image {
+  position: absolute !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 50% !important;
+  height: auto !important;
+  z-index: 2 !important;
+  margin: 0 !important;
+}
+
+.hero .hero-copy {
+  position: relative !important;
+  z-index: 4 !important;
+}
+
+.hero .image-frame.hero-portrait {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.hero .image-frame.hero-portrait img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+}
+
+@media (max-width: 650px) {
+  .hero > .hero-inner {
+    min-height: auto !important;
+  }
+}
+
