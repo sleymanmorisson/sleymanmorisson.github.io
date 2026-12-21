@@ -2703,5 +2703,229 @@ transform-origin: center bottom !important;
 }
 
 
+/* =========================================
+   SULEMANA MOHAMMED — CINEMATIC HOMEPAGE
+   Full-height editorial portrait composition
+   December 2026
+========================================= */
+
+.hero {
+  position: relative !important;
+  display: flex !important;
+  align-items: stretch !important;
+  min-height: calc(100vh - 85px) !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background:
+    radial-gradient(ellipse at 78% 45%, rgba(184,137,61,.13), transparent 42%),
+    linear-gradient(115deg, #101820 0%, #101820 52%, #172630 100%) !important;
+}
+
+.hero > .hero-inner {
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr) !important;
+  align-items: center !important;
+  width: min(1440px, 100%) !important;
+  max-width: 1440px !important;
+  min-height: calc(100vh - 85px) !important;
+  margin: 0 auto !important;
+  padding: 35px 5.5% 30px !important;
+  gap: 0 !important;
+}
+
+/* TEXT CONTENT */
+.hero .hero-copy {
+  position: relative !important;
+  z-index: 3 !important;
+  min-width: 0 !important;
+  padding: 25px 0 !important;
+}
+
+.hero .hero-topline {
+  position: relative !important;
+  margin: 0 0 22px !important;
+  z-index: 4 !important;
+}
+
+.hero .hero-identity {
+  position: relative !important;
+  z-index: 4 !important;
+  margin-bottom: 24px !important;
+}
+
+.hero .hero-statement {
+  position: relative !important;
+  z-index: 4 !important;
+  width: 125% !important;
+  max-width: 850px !important;
+  font-size: clamp(40px, 5.1vw, 70px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -.055em !important;
+  margin: 0 0 22px !important;
+}
+
+.hero .hero-intro {
+  position: relative !important;
+  z-index: 4 !important;
+  max-width: 560px !important;
+}
+
+.hero .hero-actions {
+  position: relative !important;
+  z-index: 4 !important;
+  margin-top: 25px !important;
+}
+
+/* LARGE RIGHT-SIDE PORTRAIT */
+.hero .hero-image {
+  position: relative !important;
+  z-index: 1 !important;
+  align-self: stretch !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 0 0 -65px !important;
+  padding: 0 !important;
+}
+
+.hero .image-frame.hero-portrait {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 570px !important;
+  max-height: 850px !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.hero .image-frame.hero-portrait img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: right bottom !important;
+  filter: none !important;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0,0,0,.65) 12%,
+    #000 32%
+  ) !important;
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0,0,0,.65) 12%,
+    #000 32%
+  ) !important;
+}
+
+/* SUBTLE PORTRAIT BLENDING */
+.hero .image-frame.hero-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(16,24,32,.04),
+    transparent 45%,
+    rgba(16,24,32,.48)
+  );
+}
+
+.hero .image-note {
+  position: absolute !important;
+  z-index: 2 !important;
+  bottom: 18px !important;
+  right: 18px !important;
+}
+
+/* DISCIPLINES STRIP */
+.hero .hero-disciplines {
+  position: relative !important;
+  z-index: 4 !important;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .hero,
+  .hero > .hero-inner {
+    min-height: auto !important;
+  }
+
+  .hero > .hero-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .8fr) !important;
+    padding: 35px 4% 25px !important;
+  }
+
+  .hero .hero-statement {
+    width: 120% !important;
+    font-size: clamp(36px, 5.5vw, 52px) !important;
+  }
+
+  .hero .image-frame.hero-portrait {
+    min-height: 480px !important;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  .hero,
+  .hero > .hero-inner {
+    min-height: auto !important;
+  }
+
+  .hero > .hero-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 30px 20px 25px !important;
+    gap: 10px !important;
+  }
+
+  .hero .hero-copy {
+    padding: 10px 0 0 !important;
+  }
+
+  .hero .hero-statement {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(37px, 10vw, 52px) !important;
+  }
+
+  .hero .hero-image {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    justify-content: center !important;
+  }
+
+  .hero .image-frame.hero-portrait {
+    width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  .hero .image-frame.hero-portrait img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    object-position: center bottom !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+  }
+}
+
 
 
