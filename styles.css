@@ -3240,7 +3240,7 @@ transform-origin: center bottom !important;
   .hero .hero-image {
     position: absolute !important;
     top: 0 !important;
-    right: calc((1200px - 100vw) / 2) !important;
+    right: min(0px, calc((1200px - 100vw) / 2)) !important;
     bottom: 0 !important;
     width: 50vw !important;
     max-width: none !important;
