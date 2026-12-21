@@ -3517,13 +3517,12 @@ transform-origin: center bottom !important;
 }
 
 .health-pulse-photo {
-  flex: 0 0 155px;
-  width: 155px;
-  height: 175px;
+  flex: 0 0 210px;
+  width: 210px;
+  height: 220px;
   overflow: hidden;
   background: #e8e5df;
 }
-
 .health-pulse-photo img {
   display: block;
   width: 100%;
@@ -3559,17 +3558,14 @@ transform-origin: center bottom !important;
   }
 
   .health-pulse-photo {
-    flex-basis: 110px;
-    width: 110px;
-    height: 135px;
+    flex-basis: 180px;
+    width: 180px;
+    height: 200px;
   }
-
   .health-pulse-profile-info h3 {
     font-size: 17px;
   }
 }
-
-
 
 
 
@@ -3760,29 +3756,7 @@ transform-origin: center bottom !important;
   }
 }
 
-/* Health Pulse — profile photograph sizing */
-.engagement-card .health-pulse-photo {
-  flex: 0 0 210px !important;
-  width: 210px !important;
-  height: 220px !important;
-  overflow: hidden;
-}
 
-.engagement-card .health-pulse-photo img {
-  display: block;
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-  object-position: center;
-}
-
-@media (max-width: 600px) {
-  .engagement-card .health-pulse-photo {
-    flex: 0 0 180px !important;
-    width: 180px !important;
-    height: 200px !important;
-  }
-}
 
 
 
