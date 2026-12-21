@@ -3267,3 +3267,117 @@ transform-origin: center bottom !important;
     object-position: center 20% !important;
   }
 }
+
+
+/* FINAL HOMEPAGE HERO LAYOUT */
+
+@media (min-width: 651px) {
+
+  .hero {
+    display: block !important;
+    position: relative !important;
+    min-height: calc(100vh - 90px) !important;
+    height: auto !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+
+  .hero > .hero-inner.wrap {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: calc(100vh - 170px) !important;
+    margin: 0 !important;
+    padding: 65px 50% 110px 6% !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero .hero-copy {
+    position: relative !important;
+    z-index: 4 !important;
+    width: 100% !important;
+    max-width: 700px !important;
+  }
+
+  .hero .hero-image {
+    position: absolute !important;
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 50% !important;
+    height: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 2 !important;
+  }
+
+  .hero .image-frame.hero-portrait {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    overflow: hidden !important;
+  }
+
+  .hero .image-frame.hero-portrait img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center 20% !important;
+  }
+
+  .hero .image-note {
+    z-index: 5 !important;
+  }
+
+  .hero .hero-disciplines {
+    position: relative !important;
+    z-index: 6 !important;
+    width: 100% !important;
+    margin-top: 0 !important;
+  }
+}
+
+/* PRESERVE MOBILE HERO LAYOUT */
+
+@media (max-width: 650px) {
+  .hero {
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  .hero > .hero-inner.wrap {
+    display: flex !important;
+    flex-direction: column !important;
+    width: calc(100% - 34px) !important;
+    min-height: 0 !important;
+    padding: 38px 0 0 !important;
+    margin: 0 auto !important;
+  }
+
+  .hero .hero-image {
+    position: relative !important;
+    width: 88% !important;
+    max-width: 360px !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+
+  .hero .image-frame.hero-portrait {
+    position: relative !important;
+    height: auto !important;
+  }
+
+  .hero .image-frame.hero-portrait img {
+    height: 360px !important;
+    object-fit: cover !important;
+  }
+
+  .hero .hero-disciplines {
+    position: relative !important;
+  }
+}
