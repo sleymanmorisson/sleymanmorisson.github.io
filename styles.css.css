@@ -888,3 +888,26 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Health Pulse — larger profile photograph */
+.health-pulse-photo {
+  flex: 0 0 210px;
+  width: 210px;
+  height: 220px;
+  overflow: hidden;
+}
+
+.health-pulse-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 600px) {
+  .health-pulse-photo {
+    flex: 0 0 180px;
+    width: 180px;
+    height: 200px;
+  }
+}
