@@ -3415,3 +3415,115 @@ transform-origin: center bottom !important;
   max-height: 75px;
   object-fit: contain;
 }
+
+
+/* CALLBACK REQUEST FORM */
+.callback-section {
+  padding: 70px 20px;
+  background: #0b1728;
+  color: #f5f0e6;
+}
+
+.callback-section .wrap {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.callback-section h2 {
+  color: #d6b46a;
+  margin-bottom: 12px;
+}
+
+.callback-section p {
+  color: #d5d9df;
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+
+.callback-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.callback-section label {
+  color: #e7d6b1;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.callback-section input,
+.callback-section textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid rgba(214, 180, 106, 0.45);
+  border-radius: 6px;
+  background: #14243a;
+  color: #ffffff;
+  font: inherit;
+}
+
+.callback-section input::placeholder,
+.callback-section textarea::placeholder {
+  color: #aeb8c5;
+}
+
+.callback-section textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.callback-section button {
+  margin-top: 14px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #c9a45c;
+  color: #101a28;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.callback-section button:hover {
+  background: #e0bd78;
+}
+
+.callback-section input:focus,
+.callback-section textarea:focus {
+  outline: 2px solid #c9a45c;
+  outline-offset: 2px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
