@@ -3506,6 +3506,68 @@ transform-origin: center bottom !important;
 
 
 
+/* HEALTH PULSE PROFILE */
+.health-pulse-profile {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin: 0 0 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.health-pulse-photo {
+  flex: 0 0 155px;
+  width: 155px;
+  height: 175px;
+  overflow: hidden;
+  background: #e8e5df;
+}
+
+.health-pulse-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.health-pulse-profile-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.health-pulse-profile-info h3 {
+  margin: 10px 0;
+}
+
+.health-pulse-profile-info > span {
+  display: block;
+  font-size: 10px;
+  letter-spacing: .13em;
+  color: #9b8054;
+}
+
+.health-pulse-profile-info .engagement-subtitle {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .health-pulse-profile {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .health-pulse-photo {
+    flex-basis: 110px;
+    width: 110px;
+    height: 135px;
+  }
+
+  .health-pulse-profile-info h3 {
+    font-size: 17px;
+  }
+}
 
 
 
