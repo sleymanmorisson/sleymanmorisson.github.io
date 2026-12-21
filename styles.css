@@ -3229,3 +3229,41 @@ transform-origin: center bottom !important;
   }
 }
 
+/* DEFINITIVE DESKTOP HERO PORTRAIT FIX */
+
+@media (min-width: 651px) {
+  .hero > .hero-inner {
+    position: relative !important;
+    min-height: calc(100vh - 145px) !important;
+  }
+
+  .hero .hero-image {
+    position: absolute !important;
+    top: 0 !important;
+    right: calc((1200px - 100vw) / 2) !important;
+    bottom: 0 !important;
+    width: 50vw !important;
+    max-width: none !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    z-index: 2 !important;
+  }
+
+  .hero .image-frame.hero-portrait {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    overflow: hidden !important;
+  }
+
+  .hero .image-frame.hero-portrait img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center 20% !important;
+  }
+}
