@@ -2928,4 +2928,255 @@ transform-origin: center bottom !important;
 }
 
 
+/* =========================================
+   FINAL HERO LAYOUT — STRUCTURAL CORRECTION
+   Full-width portrait, aligned headline
+========================================= */
+
+.hero {
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+  min-height: calc(100vh - 60px) !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #101820 !important;
+}
+
+.hero > .hero-inner {
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  align-items: center !important;
+  flex: 1 0 auto !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  min-height: 0 !important;
+  margin: 0 auto !important;
+  padding: 100px 45px 65px !important;
+  box-sizing: border-box !important;
+  gap: 0 !important;
+}
+
+/* Slogan: aligned across the top */
+.hero .hero-topline {
+  position: absolute !important;
+  top: 30px !important;
+  left: 45px !important;
+  right: 45px !important;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 15px !important;
+  margin: 0 !important;
+  z-index: 5 !important;
+}
+
+/* Left-hand identity and text */
+.hero .hero-copy {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  position: relative !important;
+  z-index: 4 !important;
+  width: 100% !important;
+  max-width: 720px !important;
+  padding: 0 !important;
+}
+
+.hero .hero-identity {
+  margin-bottom: 28px !important;
+}
+
+.hero .hero-statement {
+  position: relative !important;
+  width: 120% !important;
+  max-width: 790px !important;
+  font-size: clamp(42px, 4.6vw, 66px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -.055em !important;
+  margin: 0 0 22px !important;
+  z-index: 5 !important;
+}
+
+.hero .hero-intro {
+  max-width: 540px !important;
+  position: relative !important;
+  z-index: 5 !important;
+}
+
+.hero .hero-actions,
+.hero .hero-certificate-link {
+  position: relative !important;
+  z-index: 5 !important;
+}
+
+/* Portrait extends to the right edge */
+.hero .hero-image {
+  position: absolute !important;
+  top: 0 !important;
+  bottom: 0 !important;
+  right: calc((1200px - 100vw) / 2) !important;
+  width: 50vw !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  z-index: 1 !important;
+}
+
+.hero .image-frame.hero-portrait {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.hero .image-frame.hero-portrait img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0,0,0,.35) 12%,
+    #000 36%
+  ) !important;
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0,0,0,.35) 12%,
+    #000 36%
+  ) !important;
+}
+
+/* Blend image into the scientific background */
+.hero .image-frame.hero-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(16,24,32,.08),
+    transparent 45%,
+    rgba(16,24,32,.42)
+  );
+}
+
+.hero .image-note {
+  position: absolute !important;
+  right: 20px !important;
+  bottom: 16px !important;
+  z-index: 3 !important;
+}
+
+/* Discipline strip */
+.hero .hero-disciplines {
+  position: relative !important;
+  z-index: 6 !important;
+  width: 100% !important;
+  margin-top: auto !important;
+  background: rgba(10,17,24,.88) !important;
+  backdrop-filter: blur(12px);
+}
+
+.hero .hero-disciplines .wrap {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 17px 35px !important;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hero > .hero-inner {
+    padding-left: 28px !important;
+    padding-right: 28px !important;
+  }
+
+  .hero .hero-topline {
+    left: 28px !important;
+    right: 28px !important;
+  }
+
+  .hero .hero-statement {
+    font-size: clamp(38px, 5vw, 52px) !important;
+  }
+
+  .hero .hero-image {
+    width: 48vw !important;
+    right: -28px !important;
+  }
+}
+
+/* Mobile: clean stacked composition */
+@media (max-width: 650px) {
+  .hero {
+    min-height: auto !important;
+  }
+
+  .hero > .hero-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 85px 22px 25px !important;
+    gap: 20px !important;
+  }
+
+  .hero .hero-topline {
+    top: 22px !important;
+    left: 22px !important;
+    right: 22px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+
+  .hero .hero-copy {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  .hero .hero-statement {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: clamp(37px, 10vw, 52px) !important;
+  }
+
+  .hero .hero-image {
+    position: relative !important;
+    inset: auto !important;
+    width: calc(100% + 44px) !important;
+    height: auto !important;
+    margin: 0 -22px !important;
+    aspect-ratio: 4 / 3 !important;
+  }
+
+  .hero .image-frame.hero-portrait {
+    position: relative !important;
+    inset: auto !important;
+    height: 100% !important;
+  }
+
+  .hero .image-frame.hero-portrait img {
+    object-position: center 20% !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+  }
+
+  .hero .hero-disciplines .wrap {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    padding: 18px 22px !important;
+  }
+}
+
 
