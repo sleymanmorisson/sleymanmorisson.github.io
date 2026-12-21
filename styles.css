@@ -3381,3 +3381,18 @@ transform-origin: center bottom !important;
     position: relative !important;
   }
 }
+
+/* OFFICIAL HEADER LOGO */
+.header-logo {
+  display: block;
+  width: 190px;
+  height: auto;
+  max-height: 65px;
+  object-fit: contain;
+}
+
+.header .wordmark {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
