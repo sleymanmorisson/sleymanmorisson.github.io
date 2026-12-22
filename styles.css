@@ -4100,6 +4100,41 @@ transform-origin: center bottom !important;
 .impact-card:nth-child(3) .impact-symbol {
   z-index: 1;
 }
+/* TECHNOLOGY & AI — DIGITAL CIRCUIT MOTIF */
+
+.impact-card:nth-child(4) summary::after {
+  content: "⌘";
+  position: absolute;
+  top: 28px;
+  right: 78px;
+  color: rgba(217,188,128,.28);
+  font-size: 43px;
+  line-height: 1;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.impact-card:nth-child(4) .impact-symbol {
+  z-index: 1;
+}
+
+/* LEADERSHIP & SOCIETY — NETWORK MOTIF */
+
+.impact-card:nth-child(5) summary::after {
+  content: "✥";
+  position: absolute;
+  top: 28px;
+  right: 78px;
+  color: rgba(217,188,128,.28);
+  font-size: 45px;
+  line-height: 1;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.impact-card:nth-child(5) .impact-symbol {
+  z-index: 1;
+}
 /* TABLET */
 @media (max-width: 900px) {
   .impact-grid {
