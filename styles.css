@@ -4660,13 +4660,15 @@ transform-origin: center bottom !important;
   border: 0 !important;
 }
 
+
 .public-health-card .health-pulse-photo {
   width: 100% !important;
-  height: 100% !important;
-  min-height: 300px;
+  height: auto !important;
+  min-height: 0;
   flex: none !important;
-  overflow: hidden;
+  overflow: visible;
 }
+
 
 .public-health-card .health-pulse-photo img {
   display: block;
