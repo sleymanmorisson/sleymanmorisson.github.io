@@ -4288,13 +4288,14 @@ transform-origin: center bottom !important;
   padding-right: 24px;
 }
 
-/* FOOTER WIDTH REFINEMENT */
-.footer-inner {
-  max-width: 1000px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 24px;
-  padding-right: 24px;
+/* FOOTER HEIGHT REFINEMENT */
+.footer {
+  padding: 14px 0;
+}
+
+.footer-inner > small {
+  padding-top: 8px;
+  margin-top: 4px;
 }
 
 
