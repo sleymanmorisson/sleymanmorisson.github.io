@@ -11,26 +11,45 @@ function closeLightbox(){lightbox.classList.remove('visible');lightbox.setAttrib
 document.getElementById('lightboxClose').addEventListener('click',closeLightbox);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox();});
 const sections=[...document.querySelectorAll('main section[id]')],links=[...nav.querySelectorAll('a[href^="#"]')];
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));}}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(section=>observer.observe(section));
+
 const callbackToggle = document.getElementById("callback-toggle");
 const callbackForm = document.getElementById("callback-form");
+const callbackClose = document.getElementById("callback-close");
 
-if (callbackToggle && callbackForm) {
-  callbackToggle.addEventListener("click", function (event) {
+if (callbackToggle && callbackForm && callbackClose) {
+  function openCallbackForm(event) {
     event.preventDefault();
+    callbackForm.classList.add("is-visible");
+    callbackForm.setAttribute("aria-hidden", "false");
+    callbackToggle.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+    callbackClose.focus();
+  }
 
-    const isOpen = callbackForm.classList.contains("is-visible");
+  function closeCallbackForm() {
+    callbackForm.classList.remove("is-visible");
+    callbackForm.setAttribute("aria-hidden", "true");
+    callbackToggle.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+    callbackToggle.focus();
+  }
 
-    if (isOpen) {
-      callbackForm.classList.remove("is-visible");
-      callbackToggle.setAttribute("aria-expanded", "false");
-    } else {
-      callbackForm.classList.add("is-visible");
-      callbackToggle.setAttribute("aria-expanded", "true");
+  callbackToggle.addEventListener("click", openCallbackForm);
+  callbackClose.addEventListener("click", closeCallbackForm);
 
-      callbackForm.scrollIntoView({
-        behavior: "smooth",
-        block: "start"
-      });
+  callbackForm.addEventListener("click", function(event) {
+    if (event.target === callbackForm) {
+      closeCallbackForm();
+    }
+  });
+
+  document.addEventListener("keydown", function(event) {
+    if (
+      event.key === "Escape" &&
+      callbackForm.classList.contains("is-visible")
+    ) {
+      closeCallbackForm();
     }
   });
 }
+
