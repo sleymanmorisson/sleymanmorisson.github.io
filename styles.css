@@ -4673,14 +4673,15 @@ transform-origin: center bottom !important;
 }
 
 
+
 .public-health-card .health-pulse-photo img {
-  display: block;
+  display: block !important;
   width: 100% !important;
-  height: 100% !important;
-  min-height: 300px;
-  max-height: 380px;
-  object-fit: cover;
-  object-position: center;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
 }
 
 .public-health-card .health-pulse-profile-info {
@@ -4737,4 +4738,21 @@ transform-origin: center bottom !important;
 }
 
 
+
+/* HEALTH PULSE — FINAL PHOTO VISIBILITY FIX */
+.public-health-card .health-pulse-photo {
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+  background: transparent !important;
+}
+
+.public-health-card .health-pulse-photo img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
 
