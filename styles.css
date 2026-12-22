@@ -4651,42 +4651,38 @@ transform-origin: center bottom !important;
   color: #edf0f5;
 }
 
+
+/* HEALTH PULSE — PROFILE LAYOUT REFINED */
 .public-health-card .health-pulse-profile {
   display: grid !important;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1.1fr) !important;
   align-items: stretch;
   gap: 0 !important;
   width: 100%;
-  min-height: 300px;
   margin: 0 !important;
   padding: 0 !important;
   border: 0 !important;
 }
 
-
 .public-health-card .health-pulse-photo {
   width: 100% !important;
-  height: auto !important;
-  min-height: 0;
-  flex: none !important;
-  overflow: visible;
+  height: 100% !important;
+  min-height: 380px !important;
+  overflow: hidden !important;
+  background: transparent !important;
 }
-
-
 
 .public-health-card .health-pulse-photo img {
   display: block !important;
   width: 100% !important;
-  height: auto !important;
-  min-height: 0 !important;
-  max-height: none !important;
+  height: 100% !important;
+  min-height: 380px !important;
   object-fit: contain !important;
   object-position: center !important;
 }
 
 .public-health-card .health-pulse-profile-info {
   display: flex !important;
-  flex: none !important;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
@@ -4706,14 +4702,10 @@ transform-origin: center bottom !important;
   margin: 0 !important;
 }
 
-.public-health-card .health-pulse-content {
-  width: 100%;
-  box-sizing: border-box;
-}
-
+.public-health-card .health-pulse-content,
 .public-health-card .engagement-details {
-  box-sizing: border-box;
   width: 100%;
+  box-sizing: border-box;
 }
 
 @media (max-width: 700px) {
@@ -4722,17 +4714,17 @@ transform-origin: center bottom !important;
   }
 
   .public-health-card .health-pulse-photo {
-    height: 250px !important;
-    min-height: 250px;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
   }
 
- 
-.public-health-card .health-pulse-photo img {
-  height: auto !important;
-  min-height: 0 !important;
-  max-height: none !important;
-  object-fit: contain !important;
-}
+  .public-health-card .health-pulse-photo img {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    object-fit: contain !important;
+  }
 
   .public-health-card .health-pulse-profile-info {
     padding: 25px 22px !important;
@@ -4740,25 +4732,3 @@ transform-origin: center bottom !important;
 }
 
 
-
-
-/* HEALTH PULSE — FINAL PHOTO SIZE REFINEMENT */
-.public-health-card .health-pulse-photo {
-  width: 280px !important;
-  max-width: 100% !important;
-  height: auto !important;
-  min-height: 0 !important;
-  flex: 0 0 280px !important;
-  overflow: visible !important;
-  background: transparent !important;
-}
-
-.public-health-card .health-pulse-photo img {
-  display: block !important;
-  width: 100% !important;
-  height: auto !important;
-  min-height: 0 !important;
-  max-height: none !important;
-  object-fit: contain !important;
-  object-position: center !important;
-}
