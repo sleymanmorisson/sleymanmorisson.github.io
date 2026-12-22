@@ -11,3 +11,21 @@ function closeLightbox(){lightbox.classList.remove('visible');lightbox.setAttrib
 document.getElementById('lightboxClose').addEventListener('click',closeLightbox);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox();});
 const sections=[...document.querySelectorAll('main section[id]')],links=[...nav.querySelectorAll('a[href^="#"]')];
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));}}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(section=>observer.observe(section));
+document.addEventListener("DOMContentLoaded", function () {
+  const toggle = document.getElementById("callback-toggle");
+  const form = document.getElementById("callback-form");
+
+  if (!toggle || !form) return;
+
+  toggle.addEventListener("click", function (event) {
+    event.preventDefault();
+
+    const isVisible = form.classList.toggle("is-visible");
+
+    toggle.setAttribute("aria-expanded", isVisible);
+
+    if (isVisible) {
+      form.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+});
