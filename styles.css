@@ -3583,18 +3583,20 @@ transform-origin: center bottom !important;
   border-bottom: 1px solid var(--line);
 }
 
+
 .health-pulse-photo {
   flex: 0 0 210px;
   width: 210px;
-  height: 220px;
-  overflow: hidden;
-  background: #e8e5df;
+  height: auto;
+  overflow: visible;
+  background: transparent;
 }
+
 .health-pulse-photo img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   object-position: center;
 }
 
@@ -3602,6 +3604,7 @@ transform-origin: center bottom !important;
   flex: 1;
   min-width: 0;
 }
+
 
 .health-pulse-profile-info h3 {
   margin: 10px 0;
