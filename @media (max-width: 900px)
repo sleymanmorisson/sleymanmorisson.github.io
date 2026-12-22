@@ -4025,6 +4025,7 @@ transform-origin: center bottom !important;
   letter-spacing: .1em;
 }
 
+
 @keyframes impactReveal {
   from {
     opacity: 0;
@@ -4036,6 +4037,30 @@ transform-origin: center bottom !important;
   }
 }
 
+/* PUBLIC HEALTH — SUBTLE ECG MOTIF */
+
+.impact-card:first-child summary::after {
+  content: "";
+  position: absolute;
+  top: 37px;
+  right: 82px;
+  width: 100px;
+  height: 28px;
+  opacity: .22;
+  background: #d9bc80;
+  clip-path: polygon(
+    0 47%, 27% 47%, 36% 10%,
+    44% 90%, 53% 28%, 62% 47%,
+    100% 47%, 100% 54%, 65% 54%,
+    54% 43%, 44% 100%, 36% 25%,
+    30% 54%, 0 54%
+  );
+  pointer-events: none;
+}
+
+.impact-card:first-child .impact-symbol {
+  z-index: 1;
+}
 /* TABLET */
 
 @media (max-width: 900px) {
