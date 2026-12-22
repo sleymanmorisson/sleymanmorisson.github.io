@@ -4061,8 +4061,29 @@ transform-origin: center bottom !important;
 .impact-card:first-child .impact-symbol {
   z-index: 1;
 }
-/* TABLET */
 
+/* AGRICULTURE — BOTANICAL MOTIF */
+
+/* AGRICULTURE — BOTANICAL MOTIF */
+
+.impact-card:nth-child(2) summary::after {
+  content: "❧";
+  position: absolute;
+  top: 30px;
+  right: 82px;
+  color: rgba(217,188,128,.28);
+  font-family: Georgia, serif;
+  font-size: 48px;
+  line-height: 1;
+  transform: rotate(-25deg);
+  pointer-events: none;
+}
+
+.impact-card:nth-child(2) .impact-symbol {
+  z-index: 1;
+}
+
+/* TABLET */
 @media (max-width: 900px) {
   .impact-grid {
     grid-template-columns: repeat(2,minmax(0,1fr));
