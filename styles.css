@@ -4628,7 +4628,10 @@ transform-origin: center bottom !important;
 }
 
 
-
+.public-health-card {
+  background: red !important;
+  border: 5px solid yellow !important;
+}
 
 
 
