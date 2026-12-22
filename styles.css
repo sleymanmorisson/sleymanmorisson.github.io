@@ -4279,6 +4279,14 @@ transform-origin: center bottom !important;
 }
 
 
+/* FOOTER WIDTH REFINEMENT */
+.footer-inner {
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
 
 
 
