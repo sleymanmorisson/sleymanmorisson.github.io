@@ -11,21 +11,26 @@ function closeLightbox(){lightbox.classList.remove('visible');lightbox.setAttrib
 document.getElementById('lightboxClose').addEventListener('click',closeLightbox);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox();});
 const sections=[...document.querySelectorAll('main section[id]')],links=[...nav.querySelectorAll('a[href^="#"]')];
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));}}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(section=>observer.observe(section));
-document.addEventListener("DOMContentLoaded", function () {
-  const toggle = document.getElementById("callback-toggle");
-  const form = document.getElementById("callback-form");
+const callbackToggle = document.getElementById("callback-toggle");
+const callbackForm = document.getElementById("callback-form");
 
-  if (!toggle || !form) return;
-
-  toggle.addEventListener("click", function (event) {
+if (callbackToggle && callbackForm) {
+  callbackToggle.addEventListener("click", function (event) {
     event.preventDefault();
 
-    const isVisible = form.classList.toggle("is-visible");
+    const isOpen = callbackForm.classList.contains("is-visible");
 
-    toggle.setAttribute("aria-expanded", isVisible);
+    if (isOpen) {
+      callbackForm.classList.remove("is-visible");
+      callbackToggle.setAttribute("aria-expanded", "false");
+    } else {
+      callbackForm.classList.add("is-visible");
+      callbackToggle.setAttribute("aria-expanded", "true");
 
-    if (isVisible) {
-      form.scrollIntoView({ behavior: "smooth", block: "start" });
+      callbackForm.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
     }
   });
-});
+}
