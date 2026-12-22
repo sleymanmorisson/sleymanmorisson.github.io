@@ -3758,144 +3758,284 @@ transform-origin: center bottom !important;
 
 
 
-
-/* =====================================
-   IMPACT SECTION
-===================================== */
+/* =========================================
+   IMPACT — IMMERSIVE EDITORIAL DESIGN
+========================================= */
 
 .impact-section {
-  padding: 100px 20px;
-  background: #f7f6f2;
-  color: #172536;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 115px 20px 120px;
+  color: #f5f2eb;
+  background:
+    radial-gradient(ellipse at 85% 12%, rgba(183, 147, 82, .13), transparent 32%),
+    radial-gradient(ellipse at 5% 90%, rgba(53, 83, 112, .2), transparent 35%),
+    #0b1728;
+}
+
+.impact-section::before {
+  content: "IMPACT";
+  position: absolute;
+  z-index: -1;
+  top: 55px;
+  right: -35px;
+  color: rgba(255,255,255,.025);
+  font-size: clamp(100px, 20vw, 260px);
+  font-weight: 800;
+  letter-spacing: -.08em;
+  pointer-events: none;
+}
+
+.impact-section::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 380px;
+  height: 380px;
+  right: -180px;
+  bottom: 5%;
+  border: 1px solid rgba(201,164,92,.12);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgba(201,164,92,.025),
+    0 0 0 70px rgba(201,164,92,.02);
+  pointer-events: none;
 }
 
 .impact-section .wrap {
-  max-width: 1150px;
+  position: relative;
+  max-width: 1180px;
   margin: 0 auto;
 }
 
 .impact-header {
-  max-width: 720px;
-  margin-bottom: 55px;
+  position: relative;
+  max-width: 760px;
+  margin-bottom: 65px;
 }
 
 .impact-header .section-eyebrow {
-  display: block;
-  margin-bottom: 16px;
-  color: #a18450;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  color: #d0ad70;
   font-size: 10px;
   font-weight: 700;
-  letter-spacing: .2em;
+  letter-spacing: .24em;
+}
+
+.impact-header .section-eyebrow::before {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: #c9a45c;
 }
 
 .impact-header h2 {
-  margin: 0 0 20px;
-  color: #14243a;
-  font-size: clamp(38px, 6vw, 62px);
-  letter-spacing: .04em;
+  position: relative;
+  margin: 0 0 22px;
+  color: #f6f2e9;
+  font-size: clamp(55px, 9vw, 100px);
+  font-weight: 600;
+  line-height: .95;
+  letter-spacing: -.065em;
+}
+
+.impact-header h2::after {
+  content: "";
+  display: block;
+  width: 75px;
+  height: 3px;
+  margin-top: 25px;
+  background: linear-gradient(90deg, #c9a45c, transparent);
 }
 
 .impact-header p {
-  max-width: 650px;
-  color: #66717a;
+  max-width: 640px;
+  margin: 0;
+  color: #b5c0cb;
   font-size: 15px;
-  line-height: 1.9;
+  line-height: 1.95;
 }
 
 .impact-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
 }
 
 .impact-card {
   position: relative;
-  padding: 30px 25px;
-  min-height: 260px;
-  background: #ffffff;
-  border: 1px solid #e6e1d7;
-  border-top: 3px solid #b3945b;
-  transition: transform .3s ease, box-shadow .3s ease;
+  grid-column: span 2;
+  min-height: 295px;
+  padding: 30px 26px;
+  overflow: hidden;
+  background: linear-gradient(
+    145deg,
+    rgba(30, 48, 69, .95),
+    rgba(15, 29, 46, .98)
+  );
+  border: 1px solid rgba(201,164,92,.19);
+  transition:
+    transform .35s ease,
+    border-color .35s ease,
+    background .35s ease,
+    box-shadow .35s ease;
+}
+
+.impact-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.impact-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.impact-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 42px;
+  height: 2px;
+  background: #c9a45c;
+  transition: width .35s ease;
+}
+
+.impact-card::after {
+  content: "";
+  position: absolute;
+  right: -35px;
+  bottom: -55px;
+  width: 145px;
+  height: 145px;
+  border: 1px solid rgba(201,164,92,.1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 20px rgba(201,164,92,.025);
+  pointer-events: none;
 }
 
 .impact-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 35px rgba(20, 36, 58, .09);
+  transform: translateY(-7px);
+  border-color: rgba(201,164,92,.65);
+  background: linear-gradient(145deg, #233a53, #12243a);
+  box-shadow: 0 18px 40px rgba(0,0,0,.22);
+}
+
+.impact-card:hover::before {
+  width: 100%;
 }
 
 .impact-number {
   display: block;
-  margin-bottom: 25px;
-  color: #b3945b;
-  font-family: serif;
-  font-size: 27px;
+  margin-bottom: 32px;
+  color: rgba(218,187,128,.75);
+  font-family: Georgia, serif;
+  font-size: 39px;
+  font-weight: 400;
+  line-height: 1;
 }
 
 .impact-category {
   display: block;
-  margin-bottom: 12px;
-  color: #9a7c48;
+  margin-bottom: 15px;
+  color: #d5b779;
   font-size: 9px;
   font-weight: 700;
-  letter-spacing: .16em;
+  letter-spacing: .19em;
 }
 
 .impact-card h3 {
-  margin: 0 0 14px;
-  color: #172536;
-  font-size: 19px;
+  position: relative;
+  z-index: 1;
+  max-width: 280px;
+  margin: 0 0 15px;
+  color: #f4f0e8;
+  font-size: 20px;
+  font-weight: 500;
   line-height: 1.4;
 }
 
 .impact-card p {
-  margin-bottom: 22px;
-  color: #68737c;
+  position: relative;
+  z-index: 1;
+  margin: 0 0 25px;
+  color: #b4c0cb;
   font-size: 12px;
-  line-height: 1.85;
+  line-height: 1.9;
 }
 
 .impact-status {
+  position: relative;
+  z-index: 1;
   display: inline-block;
-  padding-top: 10px;
-  border-top: 1px solid #e5dfd3;
-  color: #9a7c48;
-  font-size: 9px;
+  padding: 9px 11px;
+  color: #dfc38b;
+  background: rgba(201,164,92,.08);
+  border: 1px solid rgba(201,164,92,.2);
+  font-size: 8px;
   font-weight: 700;
-  letter-spacing: .09em;
+  letter-spacing: .1em;
 }
 
-@media (max-width: 850px) {
+@media (max-width: 900px) {
   .impact-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .impact-card,
+  .impact-card:nth-child(4),
+  .impact-card:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .impact-card:last-child {
+    grid-column: 1 / -1;
   }
 }
 
 @media (max-width: 600px) {
   .impact-section {
-    padding: 70px 18px;
+    padding: 80px 18px;
+  }
+
+  .impact-section::before {
+    top: 35px;
+    right: -15px;
+    font-size: 105px;
   }
 
   .impact-header {
-    margin-bottom: 35px;
+    margin-bottom: 40px;
+  }
+
+  .impact-header h2 {
+    font-size: 64px;
+  }
+
+  .impact-header p {
+    font-size: 13px;
   }
 
   .impact-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 15px;
   }
 
-  .impact-card {
-    min-height: auto;
-    padding: 25px 22px;
+  .impact-card,
+  .impact-card:last-child {
+    grid-column: auto;
+    min-height: 0;
+    padding: 26px 23px;
+  }
+
+  .impact-number {
+    margin-bottom: 24px;
+    font-size: 34px;
   }
 }
-
-
-
-
-
-
-
 
 
 
