@@ -4083,6 +4083,23 @@ transform-origin: center bottom !important;
   z-index: 1;
 }
 
+/* RESEARCH — MOLECULAR MOTIF */
+
+.impact-card:nth-child(3) summary::after {
+  content: "⚛";
+  position: absolute;
+  top: 27px;
+  right: 78px;
+  color: rgba(217,188,128,.28);
+  font-size: 45px;
+  line-height: 1;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.impact-card:nth-child(3) .impact-symbol {
+  z-index: 1;
+}
 /* TABLET */
 @media (max-width: 900px) {
   .impact-grid {
@@ -4099,6 +4116,7 @@ transform-origin: center bottom !important;
     grid-column: 1 / -1;
   }
 }
+
 
 /* MOBILE */
 
