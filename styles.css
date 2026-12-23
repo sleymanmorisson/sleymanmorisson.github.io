@@ -563,28 +563,31 @@
 }
 
 @media (max-width: 600px) {
+
   .hero > .hero-inner {
     display: grid !important;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr) !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .85fr) !important;
+    grid-template-rows: auto auto !important;
     align-items: center !important;
     width: calc(100% - 24px) !important;
     padding: 28px 0 20px !important;
     gap: 12px !important;
   }
 
-    .hero-copy {
+  .hero-copy {
     grid-column: 1 !important;
     grid-row: 2 !important;
     min-width: 0 !important;
     max-width: 100% !important;
   }
+
   .hero-topline {
-  grid-column: 1 / -1 !important;
-  grid-row: 1 !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-  gap: 4px !important;
-}
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
+  }
 
   .hero-topline p {
     font-size: 8px !important;
@@ -609,13 +612,14 @@
     font-size: 19px !important;
   }
 
- .hero-statement {
+  .hero-statement {
     width: auto !important;
     max-width: 100% !important;
     font-size: clamp(21px, 6vw, 29px) !important;
     line-height: 1.12 !important;
     margin-bottom: 14px !important;
-}
+  }
+
   .hero-statement em {
     white-space: normal;
   }
@@ -633,7 +637,6 @@
     flex-wrap: wrap !important;
     gap: 9px !important;
   }
-
 .hero-image {
     grid-column: 2 !important;
     grid-row: 2 !important;
@@ -683,9 +686,6 @@
     font-size: 21px !important;
   }
 }
-
-
-
 
 /* =====================================================
    HOMEPAGE HERO — COMPLETE APPROVED DESIGN
